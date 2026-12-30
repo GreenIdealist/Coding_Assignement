@@ -1,0 +1,3 @@
+ulimit_cpu60 ulimit=-t,60 MEMORY_LIMIT=256 CPU_MAX_OCCUPY=50 MULTI_THREAD_ENABLE=false
+시작 20:11:27, 20:19:31~20:19:37 사이에 측정자의 개입 없이 종료 (약 8분).
+측정 스크립트가 300초에 부모 프로세스만 끝내서 앱 종료 코드는 수집하지 못했다.

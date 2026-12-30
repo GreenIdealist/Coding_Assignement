@@ -1,0 +1,328 @@
+>>> Starting Agent Boot Sequence...
+[1/5] Checking User Account               [OK]
+   ... Running as service user 'grayliar' (uid=1000)
+[2/5] Verifying Environment Variables     [OK]
+   ... All required Envs correct
+[3/5] Checking Required Files             [OK]
+   ... Verified 'secret.key' with correct key string.
+[4/5] Checking Port Availability          [OK]
+   ... Port 15034 is available.
+[5/5] Verifying Log Permission            [OK]
+   ... Log directory is writable: /home/grayliar/agent/logs
+------------------------------------------------------------
+All Boot Checks Passed!
+Agent READY
+!!! [CRITICAL] Failed to create log file at /var/log/agent-app/agent_app.log: [Errno 2] No such file or directory: '/var/log/agent-app/agent_app.log'
+!!! Proceeding with Console Logging only.
+2026-12-30 22:29:45,693 [INFO] [SafetyGuard] Process priority lowered (nice=10).
+2026-12-30 22:29:45,693 [INFO] Agent listening at port 15034
+2026-12-30 22:29:45,693 [INFO] === Agent Worker Started ===
+2026-12-30 22:29:45,693 [INFO]    > Cycle: 0 -> 256MB/Lv10 -> 0
+2026-12-30 22:29:45,693 [INFO] --- Step Info: Mode=UP, CPU Lv=1, Mem=0MB ---
+2026-12-30 22:29:45,729 [INFO] [Memory] Increasing... (+25 MB) Total: 25 MB
+2026-12-30 22:29:45,729 [INFO] [CPU] Occupy core for 1s (Level 1)
+2026-12-30 22:29:47,731 [INFO] --- Step Info: Mode=UP, CPU Lv=2, Mem=25MB ---
+2026-12-30 22:29:47,763 [INFO] [Memory] Increasing... (+25 MB) Total: 50 MB
+2026-12-30 22:29:47,763 [INFO] [CPU] Occupy core for 2s (Level 2)
+2026-12-30 22:29:50,769 [INFO] --- Step Info: Mode=UP, CPU Lv=3, Mem=50MB ---
+2026-12-30 22:29:50,805 [INFO] [Memory] Increasing... (+25 MB) Total: 75 MB
+2026-12-30 22:29:50,806 [INFO] [CPU] Occupy core for 3s (Level 3)
+2026-12-30 22:29:54,811 [INFO] --- Step Info: Mode=UP, CPU Lv=4, Mem=75MB ---
+2026-12-30 22:29:54,839 [INFO] [Memory] Increasing... (+25 MB) Total: 100 MB
+2026-12-30 22:29:54,839 [INFO] [CPU] Occupy core for 4s (Level 4)
+2026-12-30 22:29:59,843 [INFO] --- Step Info: Mode=UP, CPU Lv=5, Mem=100MB ---
+2026-12-30 22:29:59,873 [INFO] [Memory] Increasing... (+25 MB) Total: 125 MB
+2026-12-30 22:29:59,873 [INFO] [CPU] Occupy core for 5s (Level 5)
+2026-12-30 22:30:05,875 [INFO] --- Step Info: Mode=UP, CPU Lv=6, Mem=125MB ---
+2026-12-30 22:30:05,906 [INFO] [Memory] Increasing... (+25 MB) Total: 150 MB
+2026-12-30 22:30:05,906 [INFO] [CPU] Occupy core for 5s (Level 6)
+2026-12-30 22:30:11,912 [INFO] --- Step Info: Mode=UP, CPU Lv=7, Mem=150MB ---
+2026-12-30 22:30:11,945 [INFO] [Memory] Increasing... (+25 MB) Total: 175 MB
+2026-12-30 22:30:11,945 [INFO] [CPU] Occupy core for 5s (Level 7)
+2026-12-30 22:30:17,950 [INFO] --- Step Info: Mode=UP, CPU Lv=8, Mem=175MB ---
+2026-12-30 22:30:17,951 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:30:17,951 [INFO] [CPU] Occupy core for 5s (Level 8)
+2026-12-30 22:30:23,956 [INFO] --- Step Info: Mode=UP, CPU Lv=9, Mem=175MB ---
+2026-12-30 22:30:23,956 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:30:23,956 [INFO] [CPU] Occupy core for 5s (Level 9)
+2026-12-30 22:30:29,962 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:30:29,962 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:30:29,962 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:30:35,967 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:30:35,967 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:30:35,967 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:30:41,974 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:30:41,974 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:30:41,974 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:30:47,980 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:30:47,980 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:30:47,980 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:30:53,983 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:30:53,983 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:30:53,983 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:30:59,987 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:30:59,987 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:30:59,987 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:31:05,994 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:31:05,994 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:31:05,994 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:31:12,000 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:31:12,001 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:31:12,001 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:31:18,006 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:31:18,007 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:31:18,007 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:31:24,012 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:31:24,012 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:31:24,013 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:31:30,019 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:31:30,020 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:31:30,020 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:31:36,023 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:31:36,024 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:31:36,024 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:31:42,030 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:31:42,030 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:31:42,030 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:31:48,035 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:31:48,036 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:31:48,036 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:31:54,042 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:31:54,042 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:31:54,042 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:32:00,048 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:32:00,048 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:32:00,048 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:32:06,054 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:32:06,054 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:32:06,054 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:32:12,060 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:32:12,060 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:32:12,060 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:32:18,066 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:32:18,066 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:32:18,066 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:32:24,072 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:32:24,073 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:32:24,073 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:32:30,075 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:32:30,075 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:32:30,076 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:32:36,082 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:32:36,082 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:32:36,082 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:32:42,088 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:32:42,089 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:32:42,089 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:32:48,095 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:32:48,095 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:32:48,095 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:32:54,102 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:32:54,102 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:32:54,102 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:33:00,104 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:33:00,105 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:33:00,105 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:33:06,111 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:33:06,111 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:33:06,111 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:33:12,118 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:33:12,119 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:33:12,119 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:33:18,125 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:33:18,125 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:33:18,125 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:33:24,131 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:33:24,132 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:33:24,132 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:33:30,138 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:33:30,138 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:33:30,138 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:33:36,143 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:33:36,143 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:33:36,143 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:33:42,149 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:33:42,149 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:33:42,149 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:33:48,155 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:33:48,155 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:33:48,155 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:33:54,161 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:33:54,161 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:33:54,161 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:34:00,163 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:34:00,163 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:34:00,164 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:34:06,169 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:34:06,169 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:34:06,169 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:34:12,174 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:34:12,175 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:34:12,175 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:34:18,179 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:34:18,179 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:34:18,180 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:34:24,186 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:34:24,186 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:34:24,186 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:34:30,192 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:34:30,192 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:34:30,192 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:34:36,198 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:34:36,198 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:34:36,198 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:34:42,203 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:34:42,203 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:34:42,203 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:34:48,207 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:34:48,208 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:34:48,208 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:34:54,214 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:34:54,214 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:34:54,214 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:35:00,216 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:35:00,216 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:35:00,216 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:35:06,221 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:35:06,222 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:35:06,222 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:35:12,228 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:35:12,228 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:35:12,229 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:35:18,234 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:35:18,235 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:35:18,235 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:35:24,241 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:35:24,241 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:35:24,241 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:35:30,243 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:35:30,243 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:35:30,243 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:35:36,249 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:35:36,249 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:35:36,249 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:35:42,255 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:35:42,255 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:35:42,255 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:35:48,261 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:35:48,261 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:35:48,261 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:35:54,267 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:35:54,267 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:35:54,267 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:36:00,273 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:36:00,273 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:36:00,273 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:36:06,279 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:36:06,279 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:36:06,279 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:36:12,285 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:36:12,286 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:36:12,286 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:36:18,292 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:36:18,293 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:36:18,293 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:36:24,299 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:36:24,299 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:36:24,299 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:36:30,305 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:36:30,305 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:36:30,305 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:36:36,312 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:36:36,312 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:36:36,312 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:36:42,318 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:36:42,318 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:36:42,318 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:36:48,323 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:36:48,324 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:36:48,324 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:36:54,330 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:36:54,330 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:36:54,330 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:37:00,337 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:37:00,337 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:37:00,337 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:37:06,343 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:37:06,343 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:37:06,343 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:37:12,349 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:37:12,349 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:37:12,349 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:37:18,355 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:37:18,355 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:37:18,355 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:37:24,361 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:37:24,361 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:37:24,361 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:37:30,367 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:37:30,368 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:37:30,368 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:37:36,373 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:37:36,373 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:37:36,373 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:37:42,379 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:37:42,379 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:37:42,379 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:37:48,383 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:37:48,383 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:37:48,383 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:37:54,389 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:37:54,389 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:37:54,390 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:38:00,395 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:38:00,395 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:38:00,395 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:38:06,400 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:38:06,401 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:38:06,401 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:38:12,407 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:38:12,407 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:38:12,407 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:38:18,413 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:38:18,413 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:38:18,413 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:38:24,416 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:38:24,416 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:38:24,416 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:38:30,422 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:38:30,422 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:38:30,423 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:38:36,428 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:38:36,428 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:38:36,428 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:38:42,434 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:38:42,434 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:38:42,434 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:38:48,439 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:38:48,439 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:38:48,440 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:38:54,445 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:38:54,445 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:38:54,445 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:39:00,447 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:39:00,447 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:39:00,447 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:39:06,454 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:39:06,454 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:39:06,454 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:39:12,460 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:39:12,460 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:39:12,460 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:39:18,463 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:39:18,463 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:39:18,463 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:39:24,470 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:39:24,470 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:39:24,470 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:39:30,476 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:39:30,476 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:39:30,476 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:39:36,482 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:39:36,482 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:39:36,482 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:39:42,487 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 22:39:42,488 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 22:39:42,488 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:39:44,976 [WARNING] Stop signal received. Terminating now...
+2026-12-30 22:39:44,976 [INFO] === Agent Shutdown. Releasing resources. ===

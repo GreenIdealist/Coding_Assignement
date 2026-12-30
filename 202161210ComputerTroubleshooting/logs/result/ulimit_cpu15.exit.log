@@ -1,0 +1,1 @@
+ulimit_cpu15 app=./agent-leak-app ulimit_v=unlimited ulimit_t=15 MEMORY_LIMIT=256 CPU_MAX_OCCUPY=50 MULTI_THREAD_ENABLE=false / 시작 2026-12-30 22:29:44, 종료 2026-12-30 22:31:39 / exit 137

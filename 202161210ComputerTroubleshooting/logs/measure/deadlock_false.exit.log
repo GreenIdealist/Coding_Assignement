@@ -1,0 +1,1 @@
+deadlock_false ulimit=none,0 MEMORY_LIMIT=256 CPU_MAX_OCCUPY=50 MULTI_THREAD_ENABLE=false / 1초 / 스스로 종료 / exit 0

@@ -1,0 +1,3 @@
+ulimit_mem200 ulimit=-v,200000 MEMORY_LIMIT=256 CPU_MAX_OCCUPY=50 MULTI_THREAD_ENABLE=false
+시작 20:11:27, 종료 20:26:06 (약 879초). 앱이 스스로 끝나지 않아 측정자가 SIGTERM으로 종료했다.
+예정 시각의 SIGINT는 백그라운드 실행이라 무시되었다. 앱 종료 코드는 수집하지 못했다.

@@ -1,0 +1,2 @@
+ulimit_cpu15 ulimit=-t,15 MEMORY_LIMIT=256 CPU_MAX_OCCUPY=50 MULTI_THREAD_ENABLE=false
+시작 20:11:27, 20:13:24~20:13:27 사이에 스스로 종료 (약 2분). exit 137 (SIGKILL).

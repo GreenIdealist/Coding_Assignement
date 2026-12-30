@@ -1,0 +1,10 @@
+2026-12-30 22:29:45 [Worker-A] lock1 대기, lock2 대기
+2026-12-30 22:29:45 [Worker-A] lock1 잠김
+2026-12-30 22:29:45 [Worker-B] lock2 대기, lock1 대기
+2026-12-30 22:29:45 [Worker-B] lock2 잠김
+2026-12-30 22:29:46 [Worker-A] lock1 보유 중, lock2 상대방이 소유(대기)
+2026-12-30 22:29:46 [Worker-B] lock2 보유 중, lock1 상대방이 소유(대기)
+2026-12-30 22:30:16 [Worker-A] Deadlock 발생, lock2 획득 실패.
+ExitStack 락 자동 해제
+2026-12-30 22:30:16 [Worker-B] lock1 잠김
+2026-12-30 22:30:16 [Worker-B] deadlock process complete!

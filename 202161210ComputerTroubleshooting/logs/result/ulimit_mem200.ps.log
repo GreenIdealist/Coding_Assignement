@@ -1,0 +1,1507 @@
+===== 2026-12-30 22:29:45
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7 11 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 34 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      26       4  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:00 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10   45212  40844   7592 S  20.0   0.5   0:00.21 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:29:51
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  1 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:00 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:00 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10   96420  92052   7592 S  20.0   1.2   0:00.86 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:29:56
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:01 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:01 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  122024 117656   7592 S  20.0   1.5   0:01.65 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:30:01
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:02 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:02 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  147628 143260   7592 S  10.0   1.8   0:02.38 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:30:06
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:03 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:03 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  173232 168864   7592 S  20.0   2.1   0:03.11 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:30:12
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:03 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:03 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  30.0   2.5   0:03.84 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:30:17
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:04 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:04 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+     13 grayliar  30  10  198836 194468   7592 S   0.0   2.5   0:04.59 agent-l+
+===== 2026-12-30 22:30:22
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:05 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:05 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 R  18.2   2.5   0:05.42 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:30:27
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:06 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:06 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  30.0   2.5   0:06.19 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:30:33
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:06 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 RN   00:00:06 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  10.0   2.5   0:06.90 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:30:38
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:07 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 RN   00:00:07 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:07.69 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:30:43
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:08 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:08 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:08.41 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:30:48
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:09 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:09 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:09.17 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:30:53
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:09 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:09 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  10.0   2.5   0:09.92 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:30:59
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:10 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:10 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+     13 grayliar  30  10  198836 194468   7592 S   0.0   2.5   0:10.75 agent-l+
+===== 2026-12-30 22:31:04
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:11 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:11 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:11.60 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:31:09
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:12 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:12 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 R  18.2   2.5   0:12.34 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:31:14
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:13 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:13 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 R  20.0   2.5   0:13.10 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:31:20
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:13 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:13 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  10.0   2.5   0:13.82 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:31:25
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:14 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:14 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  10.0   2.5   0:14.52 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:31:30
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:15 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:15 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:15.25 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:31:35
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:15 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:15 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+     13 grayliar  30  10  198836 194468   7592 S   0.0   2.5   0:15.96 agent-l+
+===== 2026-12-30 22:31:41
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:16 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:16 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+     13 grayliar  30  10  198836 194468   7592 S   0.0   2.5   0:16.80 agent-l+
+===== 2026-12-30 22:31:46
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:17 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:17 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:17.54 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:31:51
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:18 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:18 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:18.26 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:31:56
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:18 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:18 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:18.97 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:32:01
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:19 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:19 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:19.71 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:32:07
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:20 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:20 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:20.43 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:32:12
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:21 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:21 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:21.17 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:32:17
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:21 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:21 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+     13 grayliar  30  10  198836 194468   7592 S   0.0   2.5   0:21.94 agent-l+
+===== 2026-12-30 22:32:22
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:22 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 RN   00:00:22 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  10.0   2.5   0:22.79 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:32:28
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:23 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:23 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:23.54 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:32:33
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:24 ./agent-leak-app
+grayliar     698       4  0 22:32 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 RN   00:00:24 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:24.29 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:32:38
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:24 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 RN   00:00:24 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:25.01 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:32:43
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:25 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 RN   00:00:25 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:25.72 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:32:48
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:26 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 RN   00:00:26 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  10.0   2.5   0:26.39 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:32:54
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:27 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:27 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 R  10.0   2.5   0:27.08 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:32:59
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:27 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:27 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+     13 grayliar  30  10  198836 194468   7592 S   0.0   2.5   0:27.83 agent-l+
+===== 2026-12-30 22:33:04
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:28 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:28 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:28.66 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:33:09
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:29 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:29 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  10.0   2.5   0:29.35 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:33:15
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:30 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:30 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  10.0   2.5   0:30.03 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:33:20
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:30 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 RN   00:00:30 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  10.0   2.5   0:30.72 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:33:25
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:31 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:31 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:31.46 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:33:30
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:32 ./agent-leak-app
+grayliar     922       4  0 22:33 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:32 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  18.2   2.5   0:32.16 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:33:36
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:32 ./agent-leak-app
+grayliar     946       4  0 22:33 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:32 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  10.0   2.5   0:32.89 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:33:41
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:33 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:33 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+     13 grayliar  30  10  198836 194468   7592 S   0.0   2.5   0:33.74 agent-l+
+===== 2026-12-30 22:33:46
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:34 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:34 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:34.56 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:33:51
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:35 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:35 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  10.0   2.5   0:35.31 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:33:56
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:36 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:36 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:36.05 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:34:02
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:36 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:36 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:36.78 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:34:07
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:37 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 RN   00:00:37 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 R  20.0   2.5   0:37.49 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:34:12
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:38 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 RN   00:00:38 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 R  10.0   2.5   0:38.17 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:34:17
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:38 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:38 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+     13 grayliar  30  10  198836 194468   7592 S   0.0   2.5   0:38.95 agent-l+
+===== 2026-12-30 22:34:23
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:39 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 RN   00:00:39 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+     13 grayliar  30  10  198836 194468   7592 S   0.0   2.5   0:39.85 agent-l+
+===== 2026-12-30 22:34:28
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:40 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:40 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 R  20.0   2.5   0:40.63 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:34:33
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:41 ./agent-leak-app
+grayliar    1178       4  0 22:34 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:41 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 R  20.0   2.5   0:41.38 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:34:38
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:42 ./agent-leak-app
+grayliar    1202       4  0 22:34 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:42 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 R  20.0   2.5   0:42.14 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:34:44
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:42 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:42 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:42.92 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:34:49
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:43 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:43 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  10.0   2.5   0:43.70 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:34:54
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:44 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:44 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 R  20.0   2.5   0:44.41 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:34:59
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:45 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:45 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+     13 grayliar  30  10  198836 194468   7592 S   0.0   2.5   0:45.22 agent-l+
+===== 2026-12-30 22:35:04
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:46 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 RN   00:00:46 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 R  10.0   2.5   0:46.08 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:35:10
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:46 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:46 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  10.0   2.5   0:46.83 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:35:15
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:47 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:47 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:47.57 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:35:20
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:48 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 RN   00:00:48 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:48.29 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:35:25
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:48 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:48 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:49.02 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:35:31
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:49 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:49 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  10.0   2.5   0:49.73 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:35:36
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:50 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:50 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 R  30.0   2.5   0:50.51 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:35:41
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:51 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:51 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+     13 grayliar  30  10  198836 194468   7592 S   0.0   2.5   0:51.38 agent-l+
+===== 2026-12-30 22:35:46
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:52 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:52 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:52.20 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:35:52
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:52 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:52 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:52.91 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:35:57
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:53 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:53 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  10.0   2.5   0:53.62 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:36:02
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:54 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:54 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:54.36 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:36:07
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:55 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:55 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:55.07 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:36:12
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:55 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:55 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:55.78 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:36:18
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:56 ./agent-leak-app
+grayliar    1594       4  0 22:36 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:56 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   0:56.48 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:36:23
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:57 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:57 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+     13 grayliar  30  10  198836 194468   7592 S   0.0   2.5   0:57.28 agent-l+
+===== 2026-12-30 22:36:28
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:57 ./agent-leak-app
+grayliar    1642       4  0 22:36 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 RN   00:00:57 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  10.0   2.5   0:58.00 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:36:33
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:58 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:00:58 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  18.2   2.5   0:58.69 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:36:39
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:00:59 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 RN   00:00:59 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 R  20.0   2.5   0:59.39 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:36:44
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:00 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:00 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   1:00.09 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:36:49
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:00 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:00 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   1:00.78 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:36:54
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:01 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 RN   00:01:01 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   1:01.45 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:36:59
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:02 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:02 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+     13 grayliar  30  10  198836 194468   7592 S   0.0   2.5   1:02.16 agent-l+
+===== 2026-12-30 22:37:05
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:02 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:02 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  10.0   2.5   1:02.96 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:37:10
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:03 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:03 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S   9.1   2.5   1:03.65 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:37:15
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:04 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 RN   00:01:04 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 R  20.0   2.5   1:04.34 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:37:20
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:04 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:04 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   1:05.02 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:37:26
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:05 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 RN   00:01:05 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  18.2   2.5   1:05.70 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:37:31
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:06 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:06 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   1:06.37 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:37:36
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:07 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:07 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   1:07.07 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:37:41
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:07 ./agent-leak-app
+grayliar    1930       4  0 22:37 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:07 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+     13 grayliar  30  10  198836 194468   7592 S   0.0   2.5   1:07.81 agent-l+
+===== 2026-12-30 22:37:47
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:08 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:08 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  10.0   2.5   1:08.58 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:37:52
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:09 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:09 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   1:09.26 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:37:57
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:09 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:09 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   1:09.93 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:38:02
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:10 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:10 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   1:10.62 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:38:07
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:11 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:11 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  10.0   2.5   1:11.33 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:38:13
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:11 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:11 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  10.0   2.5   1:12.01 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:38:18
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:12 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:12 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  10.0   2.5   1:12.71 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:38:23
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:13 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:13 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+     13 grayliar  30  10  198836 194468   7592 S   0.0   2.5   1:13.52 agent-l+
+===== 2026-12-30 22:38:28
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:14 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:14 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  10.0   2.5   1:14.30 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:38:34
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:15 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:15 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   1:15.09 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:38:39
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:15 ./agent-leak-app
+grayliar    2162       4  0 22:38 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:15 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   1:15.85 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:38:44
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:16 ./agent-leak-app
+grayliar    2186       4  0 22:38 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 RN   00:01:16 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   1:16.72 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:38:49
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:17 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:17 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  18.2   2.5   1:17.55 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:38:54
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:18 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:18 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 R  20.0   2.5   1:18.42 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:39:00
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:19 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:19 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+     13 grayliar  30  10  198836 194468   7592 S   0.0   2.5   1:19.22 agent-l+
+===== 2026-12-30 22:39:05
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:20 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 RN   00:01:20 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+     13 grayliar  30  10  198836 194468   7592 S   0.0   2.5   1:20.27 agent-l+
+===== 2026-12-30 22:39:10
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:21 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:21 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   1:21.17 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:39:15
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:21 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:21 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 R  10.0   2.5   1:21.88 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:39:21
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:22 ./agent-leak-app
+grayliar    2330       4  0 22:39 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:22 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   1:22.57 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:39:26
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:23 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:23 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   1:23.33 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:39:31
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:24 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:24 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 S  20.0   2.5   1:24.11 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:39:36
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:24 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:24 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     13 grayliar  30  10  198836 194468   7592 R  20.0   2.5   1:24.91 agent-l+
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+===== 2026-12-30 22:39:42
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one ulimit_mem200 -v 200000 ./agent-leak-app
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh ulimit_mem200 ./agent-leak-app
+grayliar      11       7  0 22:29 pts/0    00:00:00 ./agent-leak-app
+grayliar      13      11 14 22:29 pts/0    00:01:25 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 S    00:00:00 do_wait              agent-leak-app
+     13      13 SN   00:01:25 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     11 grayliar  20   0    3000   2300   2072 S   0.0   0.0   0:00.11 agent-l+
+     13 grayliar  30  10  198836 194468   7592 S   0.0   2.5   1:25.65 agent-l+

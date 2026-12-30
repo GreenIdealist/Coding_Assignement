@@ -1,0 +1,273 @@
+-- 핵심 쿼리 15개 (PostgreSQL, 순서대로 실행)
+-- 언제 실행해도 결과가 같도록 기준일을 2026-12-29로 고정했다.
+-- [기본 조회]
+-- Q1. 지금까지 발매한 게임 앱 목록을 확인한다.
+SELECT title, genre, price, released_at
+FROM game
+WHERE released_at <= DATE '2026-12-29'
+ORDER BY released_at;
+      title       |   genre    | price | released_at 
+------------------+------------+-------+-------------
+ 별빛 농장        | 시뮬레이션 |     0 | 2025-03-14
+ 좀비 러시        | 액션       |     0 | 2025-06-02
+ 퍼즐 아일랜드    | 퍼즐       |     0 | 2025-09-20
+ 드래곤 키우기    | RPG        |     0 | 2025-11-11
+ 타워 디펜스 제로 | 전략       |  3300 | 2026-01-15
+ 고양이 식당      | 시뮬레이션 |  1100 | 2026-02-28
+ 블록 마스터      | 퍼즐       |  2200 | 2026-04-09
+ 검은 성의 기사   | RPG        |  5500 | 2026-06-25
+ 스피드 레이서    | 레이싱     |     0 | 2026-08-07
+ 우주 정복        | 전략       |  4400 | 2026-10-30
+(10 rows)
+
+-- Q2. 회원을 최근 가입한 순서로 확인한다.
+SELECT nickname, joined_at FROM member ORDER BY joined_at DESC;
+ nickname | joined_at  
+----------+------------
+ 새싹유저 | 2026-11-01
+ 구경꾼   | 2026-10-10
+ 달빛여우 | 2026-09-01
+ 용사김씨 | 2026-05-12
+ 느린거북 | 2026-04-18
+ 초코라떼 | 2026-03-01
+ 밤샘러   | 2025-12-30
+ 퍼즐왕   | 2025-09-28
+ 번개손   | 2025-06-05
+ 하늘토끼 | 2025-04-20
+(10 rows)
+
+-- Q3. 가장 비싼 게임 3개를 확인한다. (LIMIT: 표준 SQL이 아니며 PostgreSQL, MySQL, SQLite에서 쓰는 문법)
+SELECT title, price FROM game ORDER BY price DESC LIMIT 3;
+      title       | price 
+------------------+-------
+ 검은 성의 기사   |  5500
+ 우주 정복        |  4400
+ 타워 디펜스 제로 |  3300
+(3 rows)
+
+-- Q4. 최근 30일 동안의 접속 기록을 확인한다.
+SELECT id, download_id, accessed_at, play_minutes
+FROM access_log
+WHERE accessed_at >= DATE '2026-12-29' - INTERVAL '30' DAY
+ORDER BY accessed_at;
+ id | download_id |     accessed_at     | play_minutes 
+----+-------------+---------------------+--------------
+  9 |           2 | 2026-12-01 20:30:00 |           45
+ 10 |           5 | 2026-12-03 22:15:00 |           30
+ 11 |           7 | 2026-12-05 23:40:00 |           90
+ 12 |          10 | 2026-12-10 08:20:00 |           20
+ 13 |          12 | 2026-12-14 17:55:00 |           55
+ 14 |           2 | 2026-12-18 21:10:00 |           70
+ 15 |           3 | 2026-12-20 14:00:00 |           25
+ 16 |          14 | 2026-12-22 19:30:00 |           80
+ 17 |           8 | 2026-12-24 22:00:00 |           40
+ 18 |           7 | 2026-12-27 23:20:00 |          150
+ 19 |           5 | 2026-12-28 21:45:00 |           35
+(11 rows)
+
+-- [조인]
+-- Q5. 게임별로 다운로드한 유저를 확인한다. (INNER JOIN)
+SELECT g.title, m.nickname, d.downloaded_at
+FROM download d
+INNER JOIN game g ON g.id = d.game_id
+INNER JOIN member m ON m.id = d.member_id
+ORDER BY g.id, m.id;
+      title       | nickname | downloaded_at 
+------------------+----------+---------------
+ 별빛 농장        | 하늘토끼 | 2025-05-02
+ 별빛 농장        | 퍼즐왕   | 2026-05-05
+ 별빛 농장        | 초코라떼 | 2026-06-18
+ 좀비 러시        | 번개손   | 2025-06-10
+ 좀비 러시        | 느린거북 | 2026-04-20
+ 퍼즐 아일랜드    | 퍼즐왕   | 2025-10-01
+ 퍼즐 아일랜드    | 달빛여우 | 2026-09-09
+ 드래곤 키우기    | 하늘토끼 | 2025-12-01
+ 드래곤 키우기    | 번개손   | 2026-01-05
+ 드래곤 키우기    | 밤샘러   | 2026-02-14
+ 드래곤 키우기    | 용사김씨 | 2026-07-07
+ 타워 디펜스 제로 | 밤샘러   | 2026-03-03
+ 고양이 식당      | 초코라떼 | 2026-03-10
+ 검은 성의 기사   | 하늘토끼 | 2026-07-01
+ 검은 성의 기사   | 용사김씨 | 2026-06-26
+ 스피드 레이서    | 번개손   | 2026-08-08
+ 우주 정복        | 새싹유저 | 2026-11-02
+(17 rows)
+
+-- Q6. 최근 30일 동안 누가 어떤 게임에 접속했는지 확인한다. (INNER JOIN)
+SELECT m.nickname, g.title, a.accessed_at
+FROM access_log a
+INNER JOIN download d ON d.id = a.download_id
+INNER JOIN member m ON m.id = d.member_id
+INNER JOIN game g ON g.id = d.game_id
+WHERE a.accessed_at >= DATE '2026-12-29' - INTERVAL '30' DAY
+ORDER BY a.accessed_at;
+ nickname |      title       |     accessed_at     
+----------+------------------+---------------------
+ 하늘토끼 | 드래곤 키우기    | 2026-12-01 20:30:00
+ 번개손   | 드래곤 키우기    | 2026-12-03 22:15:00
+ 밤샘러   | 드래곤 키우기    | 2026-12-05 23:40:00
+ 퍼즐왕   | 별빛 농장        | 2026-12-10 08:20:00
+ 초코라떼 | 별빛 농장        | 2026-12-14 17:55:00
+ 하늘토끼 | 드래곤 키우기    | 2026-12-18 21:10:00
+ 하늘토끼 | 검은 성의 기사   | 2026-12-20 14:00:00
+ 용사김씨 | 드래곤 키우기    | 2026-12-22 19:30:00
+ 밤샘러   | 타워 디펜스 제로 | 2026-12-24 22:00:00
+ 밤샘러   | 드래곤 키우기    | 2026-12-27 23:20:00
+ 번개손   | 드래곤 키우기    | 2026-12-28 21:45:00
+(11 rows)
+
+-- Q7. 다운로드가 없는 회원도 포함해 회원별 보유 재화를 확인한다. (LEFT JOIN)
+SELECT m.nickname, d.game_id, d.coin
+FROM member m
+LEFT JOIN download d ON d.member_id = m.id
+ORDER BY m.id, d.game_id;
+ nickname | game_id | coin 
+----------+---------+------
+ 하늘토끼 |       1 | 1200
+ 하늘토끼 |       4 | 5400
+ 하늘토끼 |       8 |  300
+ 번개손   |       2 |  800
+ 번개손   |       4 | 2500
+ 번개손   |       9 |  150
+ 밤샘러   |       4 | 9800
+ 밤샘러   |       5 |  640
+ 퍼즐왕   |       1 |  450
+ 퍼즐왕   |       3 | 2100
+ 초코라떼 |       1 | 1500
+ 초코라떼 |       6 |  700
+ 용사김씨 |       4 | 4100
+ 용사김씨 |       8 | 3200
+ 느린거북 |       2 |   90
+ 달빛여우 |       3 |   60
+ 구경꾼   |         |     
+ 새싹유저 |      10 |    0
+(18 rows)
+
+-- Q8. 발매했지만 아무도 다운로드하지 않은 게임을 확인한다. (LEFT JOIN)
+SELECT g.title, g.released_at
+FROM game g
+LEFT JOIN download d ON d.game_id = g.id
+WHERE d.id IS NULL AND g.released_at <= DATE '2026-12-29';
+    title    | released_at 
+-------------+-------------
+ 블록 마스터 | 2026-04-09
+(1 row)
+
+-- [집계]
+-- Q9. 게임별 다운로드 수를 확인한다. (COUNT)
+SELECT g.title, COUNT(d.id) AS download_count
+FROM game g
+LEFT JOIN download d ON d.game_id = g.id
+GROUP BY g.id, g.title
+ORDER BY download_count DESC, g.id;
+      title       | download_count 
+------------------+----------------
+ 드래곤 키우기    |              4
+ 별빛 농장        |              3
+ 좀비 러시        |              2
+ 퍼즐 아일랜드    |              2
+ 검은 성의 기사   |              2
+ 타워 디펜스 제로 |              1
+ 고양이 식당      |              1
+ 스피드 레이서    |              1
+ 우주 정복        |              1
+ 블록 마스터      |              0
+ 몬스터 캠프      |              0
+ 리듬 스타        |              0
+(12 rows)
+
+-- Q10. 장르별 게임 수와 평균 가격을 확인한다. (COUNT, AVG)
+SELECT genre, COUNT(*) AS game_count, ROUND(AVG(price)) AS avg_price
+FROM game
+GROUP BY genre
+ORDER BY game_count DESC, avg_price DESC;
+   genre    | game_count | avg_price 
+------------+------------+-----------
+ RPG        |          3 |      1833
+ 전략       |          2 |      3850
+ 퍼즐       |          2 |      1100
+ 시뮬레이션 |          2 |       550
+ 리듬       |          1 |      1100
+ 레이싱     |          1 |         0
+ 액션       |          1 |         0
+(7 rows)
+
+-- Q11. 총 플레이 시간이 100분 이상인 회원을 확인한다. (SUM, HAVING)
+SELECT m.nickname, SUM(a.play_minutes) AS total_minutes
+FROM access_log a
+INNER JOIN download d ON d.id = a.download_id
+INNER JOIN member m ON m.id = d.member_id
+GROUP BY m.id, m.nickname
+HAVING SUM(a.play_minutes) >= 100
+ORDER BY total_minutes DESC;
+ nickname | total_minutes 
+----------+---------------
+ 밤샘러   |           400
+ 하늘토끼 |           175
+ 용사김씨 |           140
+ 번개손   |           115
+(4 rows)
+
+-- [서브쿼리]
+-- Q12. 최근 30일 동안 접속하지 않은 회원을 찾는다.
+SELECT m.nickname
+FROM member m
+WHERE NOT EXISTS (
+    SELECT 1
+    FROM download d
+    INNER JOIN access_log a ON a.download_id = d.id
+    WHERE d.member_id = m.id AND a.accessed_at >= DATE '2026-12-29' - INTERVAL '30' DAY
+)
+ORDER BY m.id;
+ nickname 
+----------
+ 느린거북
+ 달빛여우
+ 구경꾼
+ 새싹유저
+(4 rows)
+
+-- [수정 및 삭제]
+-- Q13. 최근 30일 동안 접속하지 않은 게임의 재화를 잠김 상태로 바꾸고, 바뀐 행을 확인한다.
+UPDATE download SET coin_status = '잠김'
+WHERE id NOT IN (
+    SELECT download_id FROM access_log
+    WHERE accessed_at >= DATE '2026-12-29' - INTERVAL '30' DAY
+);
+UPDATE 9
+SELECT id, member_id, game_id, coin, coin_status FROM download WHERE coin_status = '잠김' ORDER BY id;
+ id | member_id | game_id | coin | coin_status 
+----+-----------+---------+------+-------------
+  1 |         1 |       1 | 1200 | 잠김
+  4 |         2 |       2 |  800 | 잠김
+  6 |         2 |       9 |  150 | 잠김
+  9 |         4 |       3 | 2100 | 잠김
+ 11 |         5 |       6 |  700 | 잠김
+ 13 |         6 |       8 | 3200 | 잠김
+ 15 |         7 |       2 |   90 | 잠김
+ 16 |         8 |       3 |   60 | 잠김
+ 17 |        10 |      10 |    0 | 잠김
+(9 rows)
+
+-- Q14. 1년이 지난 접속 기록을 지우고, 남은 행 수를 확인한다.
+DELETE FROM access_log WHERE accessed_at < DATE '2025-12-29';
+DELETE 2
+SELECT COUNT(*) AS remaining FROM access_log;
+ remaining 
+-----------
+        17
+(1 row)
+
+-- [인덱스]
+-- Q15. 접속 시각 인덱스를 만들고, 만들어졌는지 확인한다.
+-- 적용 이유: 접속 기록은 계속 쌓이고, 최근 30일처럼 accessed_at 범위로 자주 찾기 때문이다.
+CREATE INDEX idx_access_log_accessed_at ON access_log (accessed_at);
+CREATE INDEX
+-- pg_indexes는 PostgreSQL 전용 시스템 뷰이다.
+SELECT indexname FROM pg_indexes WHERE tablename = 'access_log' ORDER BY indexname;
+         indexname          
+----------------------------
+ access_log_pkey
+ idx_access_log_accessed_at
+(2 rows)
+

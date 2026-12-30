@@ -1,0 +1,58 @@
+>>> Starting Agent Boot Sequence...
+[1/5] Checking User Account               [OK]
+   ... Running as service user 'grayliar' (uid=1000)
+[2/5] Verifying Environment Variables     [OK]
+   ... All required Envs correct
+[3/5] Checking Required Files             [OK]
+   ... Verified 'secret.key' with correct key string.
+[4/5] Checking Port Availability          [OK]
+   ... Port 15034 is available.
+[5/5] Verifying Log Permission            [OK]
+   ... Log directory is writable: /home/grayliar/agent/logs
+------------------------------------------------------------
+All Boot Checks Passed!
+Agent READY
+!!! [CRITICAL] Failed to create log file at /var/log/agent-app/agent_app.log: [Errno 2] No such file or directory: '/var/log/agent-app/agent_app.log'
+!!! Proceeding with Console Logging only.
+2026-12-30 19:37:10,552 [INFO] [SafetyGuard] Process priority lowered (nice=10).
+2026-12-30 19:37:10,552 [INFO] Agent listening at port 15034
+2026-12-30 19:37:10,552 [INFO] === Agent Worker Started ===
+2026-12-30 19:37:10,552 [INFO]    > Cycle: 0 -> 256MB/Lv10 -> 0
+2026-12-30 19:37:10,552 [INFO] --- Step Info: Mode=UP, CPU Lv=1, Mem=0MB ---
+2026-12-30 19:37:10,567 [INFO] [Memory] Increasing... (+25 MB) Total: 25 MB
+2026-12-30 19:37:10,567 [INFO] [CPU] Occupy core for 1s (Level 1)
+2026-12-30 19:37:12,573 [INFO] --- Step Info: Mode=UP, CPU Lv=2, Mem=25MB ---
+2026-12-30 19:37:12,590 [INFO] [Memory] Increasing... (+25 MB) Total: 50 MB
+2026-12-30 19:37:12,590 [INFO] [CPU] Occupy core for 2s (Level 2)
+2026-12-30 19:37:15,596 [INFO] --- Step Info: Mode=UP, CPU Lv=3, Mem=50MB ---
+2026-12-30 19:37:15,611 [INFO] [Memory] Increasing... (+25 MB) Total: 75 MB
+2026-12-30 19:37:15,611 [INFO] [CPU] Occupy core for 3s (Level 3)
+2026-12-30 19:37:19,617 [INFO] --- Step Info: Mode=UP, CPU Lv=4, Mem=75MB ---
+2026-12-30 19:37:19,634 [INFO] [Memory] Increasing... (+25 MB) Total: 100 MB
+2026-12-30 19:37:19,635 [INFO] [CPU] Occupy core for 4s (Level 4)
+2026-12-30 19:37:24,641 [INFO] --- Step Info: Mode=UP, CPU Lv=5, Mem=100MB ---
+2026-12-30 19:37:24,659 [INFO] [Memory] Increasing... (+25 MB) Total: 125 MB
+2026-12-30 19:37:24,659 [INFO] [CPU] Occupy core for 5s (Level 5)
+2026-12-30 19:37:30,666 [INFO] --- Step Info: Mode=UP, CPU Lv=6, Mem=125MB ---
+2026-12-30 19:37:30,680 [INFO] [Memory] Increasing... (+25 MB) Total: 150 MB
+2026-12-30 19:37:30,681 [INFO] [CPU] Occupy core for 5s (Level 6)
+2026-12-30 19:37:36,685 [INFO] --- Step Info: Mode=UP, CPU Lv=7, Mem=150MB ---
+2026-12-30 19:37:36,701 [INFO] [Memory] Increasing... (+25 MB) Total: 175 MB
+2026-12-30 19:37:36,701 [INFO] [CPU] Occupy core for 5s (Level 7)
+2026-12-30 19:37:42,707 [INFO] --- Step Info: Mode=UP, CPU Lv=8, Mem=175MB ---
+2026-12-30 19:37:42,707 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 19:37:42,707 [INFO] [CPU] Occupy core for 5s (Level 8)
+2026-12-30 19:37:48,713 [INFO] --- Step Info: Mode=UP, CPU Lv=9, Mem=175MB ---
+2026-12-30 19:37:48,714 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 19:37:48,714 [INFO] [CPU] Occupy core for 5s (Level 9)
+2026-12-30 19:37:54,721 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 19:37:54,721 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 19:37:54,722 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 19:38:00,728 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 19:38:00,728 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 19:38:00,728 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 19:38:06,734 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=175MB ---
+2026-12-30 19:38:06,734 [CRITICAL] [Memory] OOM Detected during ramp-up!
+2026-12-30 19:38:06,735 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 19:38:10,457 [WARNING] Stop signal received. Terminating now...
+2026-12-30 19:38:10,457 [INFO] === Agent Shutdown. Releasing resources. ===

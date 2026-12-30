@@ -1,0 +1,250 @@
+===== 2026-12-30 20:11:28
+grayliar       1       0  0 20:11 pts/0    00:00:00 bash /tmp/tmp.1vB5FVCX5O/one.sh cpu_occupy10 ./agent-leak-app 130 none 0 256 10 false
+grayliar       5       1  6 20:11 pts/0    00:00:00 ./agent-leak-app
+grayliar       7       5 22 20:11 pts/0    00:00:00 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+      5       5 S+   00:00:00 do_wait              agent-leak-app
+      7       7 RN+  00:00:00 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      5 grayliar  20   0    3000   2308   2080 S   0.0   0.0   0:00.07 agent-l+
+      7 grayliar  30  10   45212  40792   7544 S   0.0   0.5   0:00.25 agent-l+
+===== 2026-12-30 20:11:33
+grayliar       1       0  0 20:11 pts/0    00:00:00 bash /tmp/tmp.1vB5FVCX5O/one.sh cpu_occupy10 ./agent-leak-app 130 none 0 256 10 false
+grayliar       5       1  1 20:11 pts/0    00:00:00 ./agent-leak-app
+grayliar       7       5 12 20:11 pts/0    00:00:00 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+      5       5 S+   00:00:00 do_wait              agent-leak-app
+      7       7 SN+  00:00:00 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      7 grayliar  30  10   96420  92000   7544 R  10.0   1.2   0:00.81 agent-l+
+      5 grayliar  20   0    3000   2308   2080 S   0.0   0.0   0:00.07 agent-l+
+===== 2026-12-30 20:11:39
+grayliar       1       0  0 20:11 pts/0    00:00:00 bash /tmp/tmp.1vB5FVCX5O/one.sh cpu_occupy10 ./agent-leak-app 130 none 0 256 10 false
+grayliar       5       1  0 20:11 pts/0    00:00:00 ./agent-leak-app
+grayliar       7       5 13 20:11 pts/0    00:00:01 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+      5       5 S+   00:00:00 do_wait              agent-leak-app
+      7       7 RN+  00:00:01 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      7 grayliar  30  10  122024 117604   7544 S  20.0   1.5   0:01.58 agent-l+
+      5 grayliar  20   0    3000   2308   2080 S   0.0   0.0   0:00.07 agent-l+
+===== 2026-12-30 20:11:44
+grayliar       1       0  0 20:11 pts/0    00:00:00 bash /tmp/tmp.1vB5FVCX5O/one.sh cpu_occupy10 ./agent-leak-app 130 none 0 256 10 false
+grayliar       5       1  0 20:11 pts/0    00:00:00 ./agent-leak-app
+grayliar       7       5 13 20:11 pts/0    00:00:02 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+      5       5 S+   00:00:00 do_wait              agent-leak-app
+      7       7 SN+  00:00:02 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      7 grayliar  30  10  147628 143208   7544 S  20.0   1.8   0:02.30 agent-l+
+      5 grayliar  20   0    3000   2308   2080 S   0.0   0.0   0:00.07 agent-l+
+===== 2026-12-30 20:11:49
+grayliar       1       0  0 20:11 pts/0    00:00:00 bash /tmp/tmp.1vB5FVCX5O/one.sh cpu_occupy10 ./agent-leak-app 130 none 0 256 10 false
+grayliar       5       1  0 20:11 pts/0    00:00:00 ./agent-leak-app
+grayliar       7       5 13 20:11 pts/0    00:00:02 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+      5       5 S+   00:00:00 do_wait              agent-leak-app
+      7       7 SN+  00:00:02 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      7 grayliar  30  10  173232 168812   7544 S  20.0   2.1   0:02.99 agent-l+
+      5 grayliar  20   0    3000   2308   2080 S   0.0   0.0   0:00.07 agent-l+
+===== 2026-12-30 20:11:54
+grayliar       1       0  0 20:11 pts/0    00:00:00 bash /tmp/tmp.1vB5FVCX5O/one.sh cpu_occupy10 ./agent-leak-app 130 none 0 256 10 false
+grayliar       5       1  0 20:11 pts/0    00:00:00 ./agent-leak-app
+grayliar       7       5 13 20:11 pts/0    00:00:03 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+      5       5 S+   00:00:00 do_wait              agent-leak-app
+      7       7 SN+  00:00:03 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      7 grayliar  30  10  198836 194416   7544 S  20.0   2.5   0:03.70 agent-l+
+      5 grayliar  20   0    3000   2308   2080 S   0.0   0.0   0:00.07 agent-l+
+===== 2026-12-30 20:11:59
+grayliar       1       0  0 20:11 pts/0    00:00:00 bash /tmp/tmp.1vB5FVCX5O/one.sh cpu_occupy10 ./agent-leak-app 130 none 0 256 10 false
+grayliar       5       1  0 20:11 pts/0    00:00:00 ./agent-leak-app
+grayliar       7       5 13 20:11 pts/0    00:00:04 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+      5       5 S+   00:00:00 do_wait              agent-leak-app
+      7       7 SN+  00:00:04 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      7 grayliar  30  10  224440 220020   7544 S  20.0   2.8   0:04.39 agent-l+
+      5 grayliar  20   0    3000   2308   2080 S   0.0   0.0   0:00.07 agent-l+
+===== 2026-12-30 20:12:05
+grayliar       1       0  0 20:11 pts/0    00:00:00 bash /tmp/tmp.1vB5FVCX5O/one.sh cpu_occupy10 ./agent-leak-app 130 none 0 256 10 false
+grayliar       5       1  0 20:11 pts/0    00:00:00 ./agent-leak-app
+grayliar       7       5 13 20:11 pts/0    00:00:05 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+      5       5 S+   00:00:00 do_wait              agent-leak-app
+      7       7 SN+  00:00:05 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      5 grayliar  20   0    3000   2308   2080 S   0.0   0.0   0:00.07 agent-l+
+      7 grayliar  30  10  224440 220020   7544 S   0.0   2.8   0:05.16 agent-l+
+===== 2026-12-30 20:12:10
+grayliar       1       0  0 20:11 pts/0    00:00:00 bash /tmp/tmp.1vB5FVCX5O/one.sh cpu_occupy10 ./agent-leak-app 130 none 0 256 10 false
+grayliar       5       1  0 20:11 pts/0    00:00:00 ./agent-leak-app
+grayliar       7       5 13 20:11 pts/0    00:00:05 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+      5       5 S+   00:00:00 do_wait              agent-leak-app
+      7       7 RN+  00:00:05 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      7 grayliar  30  10  250044 245624   7544 S  20.0   3.1   0:05.93 agent-l+
+      5 grayliar  20   0    3000   2308   2080 S   0.0   0.0   0:00.07 agent-l+
+===== 2026-12-30 20:12:15
+grayliar       1       0  0 20:11 pts/0    00:00:00 bash /tmp/tmp.1vB5FVCX5O/one.sh cpu_occupy10 ./agent-leak-app 130 none 0 256 10 false
+grayliar       5       1  0 20:11 pts/0    00:00:00 ./agent-leak-app
+grayliar       7       5 13 20:11 pts/0    00:00:06 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+      5       5 S+   00:00:00 do_wait              agent-leak-app
+      7       7 SN+  00:00:06 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      7 grayliar  30  10  275648 271228   7544 S  20.0   3.5   0:06.61 agent-l+
+      5 grayliar  20   0    3000   2308   2080 S   0.0   0.0   0:00.07 agent-l+
+===== 2026-12-30 20:12:20
+grayliar       1       0  0 20:11 pts/0    00:00:00 bash /tmp/tmp.1vB5FVCX5O/one.sh cpu_occupy10 ./agent-leak-app 130 none 0 256 10 false
+grayliar       5       1  0 20:11 pts/0    00:00:00 ./agent-leak-app
+grayliar       7       5 13 20:11 pts/0    00:00:07 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+      5       5 S+   00:00:00 do_wait              agent-leak-app
+      7       7 RN+  00:00:07 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      7 grayliar  30  10  301252 296832   7544 S  18.2   3.8   0:07.31 agent-l+
+      5 grayliar  20   0    3000   2308   2080 S   0.0   0.0   0:00.07 agent-l+
+===== 2026-12-30 20:12:26
+grayliar       1       0  0 20:11 pts/0    00:00:00 bash /tmp/tmp.1vB5FVCX5O/one.sh cpu_occupy10 ./agent-leak-app 130 none 0 256 10 false
+grayliar       5       1  0 20:11 pts/0    00:00:00 ./agent-leak-app
+grayliar       7       5 13 20:11 pts/0    00:00:07 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+      5       5 S+   00:00:00 do_wait              agent-leak-app
+      7       7 SN+  00:00:07 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      7 grayliar  30  10  275648 271228   7544 S  20.0   3.5   0:07.97 agent-l+
+      5 grayliar  20   0    3000   2308   2080 S   0.0   0.0   0:00.07 agent-l+
+===== 2026-12-30 20:12:31
+grayliar       1       0  0 20:11 pts/0    00:00:00 bash /tmp/tmp.1vB5FVCX5O/one.sh cpu_occupy10 ./agent-leak-app 130 none 0 256 10 false
+grayliar       5       1  0 20:11 pts/0    00:00:00 ./agent-leak-app
+grayliar       7       5 13 20:11 pts/0    00:00:08 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+      5       5 S+   00:00:00 do_wait              agent-leak-app
+      7       7 RN+  00:00:08 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      7 grayliar  30  10  250044 245624   7544 S  20.0   3.1   0:08.63 agent-l+
+      5 grayliar  20   0    3000   2308   2080 S   0.0   0.0   0:00.07 agent-l+
+===== 2026-12-30 20:12:36
+grayliar       1       0  0 20:11 pts/0    00:00:00 bash /tmp/tmp.1vB5FVCX5O/one.sh cpu_occupy10 ./agent-leak-app 130 none 0 256 10 false
+grayliar       5       1  0 20:11 pts/0    00:00:00 ./agent-leak-app
+grayliar       7       5 13 20:11 pts/0    00:00:09 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+      5       5 S+   00:00:00 do_wait              agent-leak-app
+      7       7 RN+  00:00:09 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      7 grayliar  30  10  224440 220020   7544 S   9.1   2.8   0:09.30 agent-l+
+      5 grayliar  20   0    3000   2308   2080 S   0.0   0.0   0:00.07 agent-l+
+===== 2026-12-30 20:12:41
+grayliar       1       0  0 20:11 pts/0    00:00:00 bash /tmp/tmp.1vB5FVCX5O/one.sh cpu_occupy10 ./agent-leak-app 130 none 0 256 10 false
+grayliar       5       1  0 20:11 pts/0    00:00:00 ./agent-leak-app
+grayliar       7       5 13 20:11 pts/0    00:00:09 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+      5       5 S+   00:00:00 do_wait              agent-leak-app
+      7       7 SN+  00:00:09 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      5 grayliar  20   0    3000   2308   2080 S   0.0   0.0   0:00.07 agent-l+
+      7 grayliar  30  10  224440 220020   7544 S   0.0   2.8   0:09.98 agent-l+
+===== 2026-12-30 20:12:46
+grayliar       1       0  0 20:11 pts/0    00:00:00 bash /tmp/tmp.1vB5FVCX5O/one.sh cpu_occupy10 ./agent-leak-app 130 none 0 256 10 false
+grayliar       5       1  0 20:11 pts/0    00:00:00 ./agent-leak-app
+grayliar       7       5 13 20:11 pts/0    00:00:10 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+      5       5 S+   00:00:00 do_wait              agent-leak-app
+      7       7 SN+  00:00:10 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      5 grayliar  20   0    3000   2308   2080 S   0.0   0.0   0:00.07 agent-l+
+      7 grayliar  30  10  198836 194416   7544 S   0.0   2.5   0:10.77 agent-l+
+===== 2026-12-30 20:12:52
+grayliar       1       0  0 20:11 pts/0    00:00:00 bash /tmp/tmp.1vB5FVCX5O/one.sh cpu_occupy10 ./agent-leak-app 130 none 0 256 10 false
+grayliar       5       1  0 20:11 pts/0    00:00:00 ./agent-leak-app
+grayliar       7       5 13 20:11 pts/0    00:00:11 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+      5       5 S+   00:00:00 do_wait              agent-leak-app
+      7       7 SN+  00:00:11 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      7 grayliar  30  10  173232 168812   7544 S  10.0   2.1   0:11.45 agent-l+
+      5 grayliar  20   0    3000   2308   2080 S   0.0   0.0   0:00.07 agent-l+
+===== 2026-12-30 20:12:57
+grayliar       1       0  0 20:11 pts/0    00:00:00 bash /tmp/tmp.1vB5FVCX5O/one.sh cpu_occupy10 ./agent-leak-app 130 none 0 256 10 false
+grayliar       5       1  0 20:11 pts/0    00:00:00 ./agent-leak-app
+grayliar       7       5 13 20:11 pts/0    00:00:12 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+      5       5 S+   00:00:00 do_wait              agent-leak-app
+      7       7 RN+  00:00:12 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      7 grayliar  30  10  147628 143208   7544 S  20.0   1.8   0:12.11 agent-l+
+      5 grayliar  20   0    3000   2308   2080 S   0.0   0.0   0:00.07 agent-l+
+===== 2026-12-30 20:13:02
+grayliar       1       0  0 20:11 pts/0    00:00:00 bash /tmp/tmp.1vB5FVCX5O/one.sh cpu_occupy10 ./agent-leak-app 130 none 0 256 10 false
+grayliar       5       1  0 20:11 pts/0    00:00:00 ./agent-leak-app
+grayliar       7       5 13 20:11 pts/0    00:00:12 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+      5       5 S+   00:00:00 do_wait              agent-leak-app
+      7       7 SN+  00:00:12 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      5 grayliar  20   0    3000   2308   2080 S   0.0   0.0   0:00.07 agent-l+
+      7 grayliar  30  10  122024 117604   7544 S   0.0   1.5   0:12.64 agent-l+
+===== 2026-12-30 20:13:07
+grayliar       1       0  0 20:11 pts/0    00:00:00 bash /tmp/tmp.1vB5FVCX5O/one.sh cpu_occupy10 ./agent-leak-app 130 none 0 256 10 false
+grayliar       5       1  0 20:11 pts/0    00:00:00 ./agent-leak-app
+grayliar       7       5 13 20:11 pts/0    00:00:13 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+      5       5 S+   00:00:00 do_wait              agent-leak-app
+      7       7 SN+  00:00:13 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      5 grayliar  20   0    3000   2308   2080 S   0.0   0.0   0:00.07 agent-l+
+      7 grayliar  30  10   70816  66396   7544 S   0.0   0.8   0:13.12 agent-l+
+===== 2026-12-30 20:13:13
+grayliar       1       0  0 20:11 pts/0    00:00:00 bash /tmp/tmp.1vB5FVCX5O/one.sh cpu_occupy10 ./agent-leak-app 130 none 0 256 10 false
+grayliar       5       1  0 20:11 pts/0    00:00:00 ./agent-leak-app
+grayliar       7       5 12 20:11 pts/0    00:00:13 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+      5       5 S+   00:00:00 do_wait              agent-leak-app
+      7       7 RN+  00:00:13 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      7 grayliar  30  10   70800  66360   7544 S  20.0   0.8   0:13.50 agent-l+
+      5 grayliar  20   0    3000   2308   2080 S   0.0   0.0   0:00.07 agent-l+
+===== 2026-12-30 20:13:18
+grayliar       1       0  0 20:11 pts/0    00:00:00 bash /tmp/tmp.1vB5FVCX5O/one.sh cpu_occupy10 ./agent-leak-app 130 none 0 256 10 false
+grayliar       5       1  0 20:11 pts/0    00:00:00 ./agent-leak-app
+grayliar       7       5 12 20:11 pts/0    00:00:14 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+      5       5 S+   00:00:00 do_wait              agent-leak-app
+      7       7 SN+  00:00:14 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      5 grayliar  20   0    3000   2308   2080 S   0.0   0.0   0:00.07 agent-l+
+      7 grayliar  30  10   96400  91960   7544 S   0.0   1.2   0:14.12 agent-l+
+===== 2026-12-30 20:13:23
+grayliar       1       0  0 20:11 pts/0    00:00:00 bash /tmp/tmp.1vB5FVCX5O/one.sh cpu_occupy10 ./agent-leak-app 130 none 0 256 10 false
+grayliar       5       1  0 20:11 pts/0    00:00:00 ./agent-leak-app
+grayliar       7       5 12 20:11 pts/0    00:00:14 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+      5       5 S+   00:00:00 do_wait              agent-leak-app
+      7       7 SN+  00:00:14 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      5 grayliar  20   0    3000   2308   2080 S   0.0   0.0   0:00.07 agent-l+
+      7 grayliar  30  10  122000 117560   7544 S   0.0   1.5   0:14.77 agent-l+
+===== 2026-12-30 20:13:28
+grayliar       1       0  0 20:11 pts/0    00:00:00 bash /tmp/tmp.1vB5FVCX5O/one.sh cpu_occupy10 ./agent-leak-app 130 none 0 256 10 false
+grayliar       5       1  0 20:11 pts/0    00:00:00 ./agent-leak-app
+grayliar       7       5 12 20:11 pts/0    00:00:15 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+      5       5 S+   00:00:00 do_wait              agent-leak-app
+      7       7 SN+  00:00:15 poll_schedule_timeou agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      7 grayliar  30  10  147600 143160   7544 S  10.0   1.8   0:15.53 agent-l+
+      5 grayliar  20   0    3000   2308   2080 S   0.0   0.0   0:00.07 agent-l+
+===== 2026-12-30 20:13:33
+grayliar       1       0  0 20:11 pts/0    00:00:00 bash /tmp/tmp.1vB5FVCX5O/one.sh cpu_occupy10 ./agent-leak-app 130 none 0 256 10 false
+grayliar       5       1  0 20:11 pts/0    00:00:00 ./agent-leak-app
+grayliar       7       5 12 20:11 pts/0    00:00:16 ./agent-leak-app
+    PID     TID STAT     TIME WCHAN                COMMAND
+      5       5 S+   00:00:00 do_wait              agent-leak-app
+      7       7 RN+  00:00:16 -                    agent-leak-app
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+      7 grayliar  30  10  173200 168760   7544 S  20.0   2.1   0:16.20 agent-l+
+      5 grayliar  20   0    3000   2308   2080 S   0.0   0.0   0:00.07 agent-l+

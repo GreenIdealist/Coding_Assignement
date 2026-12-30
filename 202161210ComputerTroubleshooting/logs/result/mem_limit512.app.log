@@ -1,0 +1,404 @@
+>>> Starting Agent Boot Sequence...
+[1/5] Checking User Account               [OK]
+   ... Running as service user 'grayliar' (uid=1000)
+[2/5] Verifying Environment Variables     [OK]
+   ... All required Envs correct
+[3/5] Checking Required Files             [OK]
+   ... Verified 'secret.key' with correct key string.
+[4/5] Checking Port Availability          [OK]
+   ... Port 15034 is available.
+[5/5] Verifying Log Permission            [OK]
+   ... Log directory is writable: /home/grayliar/agent/logs
+------------------------------------------------------------
+All Boot Checks Passed!
+Agent READY
+!!! [CRITICAL] Failed to create log file at /var/log/agent-app/agent_app.log: [Errno 2] No such file or directory: '/var/log/agent-app/agent_app.log'
+!!! Proceeding with Console Logging only.
+2026-12-30 22:29:45,691 [INFO] [SafetyGuard] Process priority lowered (nice=10).
+2026-12-30 22:29:45,691 [INFO] Agent listening at port 15034
+2026-12-30 22:29:45,691 [INFO] === Agent Worker Started ===
+2026-12-30 22:29:45,691 [INFO]    > Cycle: 0 -> 256MB/Lv10 -> 0
+2026-12-30 22:29:45,691 [INFO] --- Step Info: Mode=UP, CPU Lv=1, Mem=0MB ---
+2026-12-30 22:29:45,720 [INFO] [Memory] Increasing... (+25 MB) Total: 25 MB
+2026-12-30 22:29:45,720 [INFO] [CPU] Occupy core for 1s (Level 1)
+2026-12-30 22:29:47,726 [INFO] --- Step Info: Mode=UP, CPU Lv=2, Mem=25MB ---
+2026-12-30 22:29:47,746 [INFO] [Memory] Increasing... (+25 MB) Total: 50 MB
+2026-12-30 22:29:47,747 [INFO] [CPU] Occupy core for 2s (Level 2)
+2026-12-30 22:29:50,752 [INFO] --- Step Info: Mode=UP, CPU Lv=3, Mem=50MB ---
+2026-12-30 22:29:50,775 [INFO] [Memory] Increasing... (+25 MB) Total: 75 MB
+2026-12-30 22:29:50,775 [INFO] [CPU] Occupy core for 3s (Level 3)
+2026-12-30 22:29:54,782 [INFO] --- Step Info: Mode=UP, CPU Lv=4, Mem=75MB ---
+2026-12-30 22:29:54,802 [INFO] [Memory] Increasing... (+25 MB) Total: 100 MB
+2026-12-30 22:29:54,802 [INFO] [CPU] Occupy core for 4s (Level 4)
+2026-12-30 22:29:59,808 [INFO] --- Step Info: Mode=UP, CPU Lv=5, Mem=100MB ---
+2026-12-30 22:29:59,828 [INFO] [Memory] Increasing... (+25 MB) Total: 125 MB
+2026-12-30 22:29:59,828 [INFO] [CPU] Occupy core for 5s (Level 5)
+2026-12-30 22:30:05,834 [INFO] --- Step Info: Mode=UP, CPU Lv=6, Mem=125MB ---
+2026-12-30 22:30:05,852 [INFO] [Memory] Increasing... (+25 MB) Total: 150 MB
+2026-12-30 22:30:05,852 [INFO] [CPU] Occupy core for 5s (Level 6)
+2026-12-30 22:30:11,859 [INFO] --- Step Info: Mode=UP, CPU Lv=7, Mem=150MB ---
+2026-12-30 22:30:11,876 [INFO] [Memory] Increasing... (+25 MB) Total: 175 MB
+2026-12-30 22:30:11,876 [INFO] [CPU] Occupy core for 5s (Level 7)
+2026-12-30 22:30:17,882 [INFO] --- Step Info: Mode=UP, CPU Lv=8, Mem=175MB ---
+2026-12-30 22:30:17,900 [INFO] [Memory] Increasing... (+25 MB) Total: 200 MB
+2026-12-30 22:30:17,900 [INFO] [CPU] Occupy core for 5s (Level 8)
+2026-12-30 22:30:23,906 [INFO] --- Step Info: Mode=UP, CPU Lv=9, Mem=200MB ---
+2026-12-30 22:30:23,925 [INFO] [Memory] Increasing... (+25 MB) Total: 225 MB
+2026-12-30 22:30:23,925 [INFO] [CPU] Occupy core for 5s (Level 9)
+2026-12-30 22:30:29,931 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=225MB ---
+2026-12-30 22:30:29,950 [INFO] [Memory] Increasing... (+25 MB) Total: 250 MB
+2026-12-30 22:30:29,950 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:30:35,956 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=250MB ---
+2026-12-30 22:30:35,972 [INFO] [Memory] Increasing... (+25 MB) Total: 275 MB
+2026-12-30 22:30:35,972 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:30:41,979 [INFO] >>> PEAK REACHED (Max Load). Switching to RAMP DOWN. ▼ <<<
+2026-12-30 22:30:41,979 [INFO] --- Step Info: Mode=DOWN, CPU Lv=9, Mem=275MB ---
+2026-12-30 22:30:41,980 [INFO] [Memory] Releasing... (-25MB) Total: 250MB
+2026-12-30 22:30:41,980 [INFO] [CPU] Occupy core for 5s (Level 9)
+2026-12-30 22:30:47,985 [INFO] --- Step Info: Mode=DOWN, CPU Lv=8, Mem=250MB ---
+2026-12-30 22:30:47,987 [INFO] [Memory] Releasing... (-25MB) Total: 225MB
+2026-12-30 22:30:47,987 [INFO] [CPU] Occupy core for 5s (Level 8)
+2026-12-30 22:30:53,993 [INFO] --- Step Info: Mode=DOWN, CPU Lv=7, Mem=225MB ---
+2026-12-30 22:30:53,993 [INFO] [Memory] Releasing... (-25MB) Total: 200MB
+2026-12-30 22:30:53,994 [INFO] [CPU] Occupy core for 5s (Level 7)
+2026-12-30 22:30:59,995 [INFO] --- Step Info: Mode=DOWN, CPU Lv=6, Mem=200MB ---
+2026-12-30 22:30:59,996 [INFO] [Memory] Releasing... (-25MB) Total: 175MB
+2026-12-30 22:30:59,996 [INFO] [CPU] Occupy core for 5s (Level 6)
+2026-12-30 22:31:06,003 [INFO] --- Step Info: Mode=DOWN, CPU Lv=5, Mem=175MB ---
+2026-12-30 22:31:06,004 [INFO] [Memory] Releasing... (-25MB) Total: 150MB
+2026-12-30 22:31:06,004 [INFO] [CPU] Occupy core for 5s (Level 5)
+2026-12-30 22:31:12,010 [INFO] --- Step Info: Mode=DOWN, CPU Lv=4, Mem=150MB ---
+2026-12-30 22:31:12,011 [INFO] [Memory] Releasing... (-25MB) Total: 125MB
+2026-12-30 22:31:12,011 [INFO] [CPU] Occupy core for 4s (Level 4)
+2026-12-30 22:31:17,017 [INFO] --- Step Info: Mode=DOWN, CPU Lv=3, Mem=125MB ---
+2026-12-30 22:31:17,018 [INFO] [Memory] Releasing... (-25MB) Total: 100MB
+2026-12-30 22:31:17,018 [INFO] [CPU] Occupy core for 3s (Level 3)
+2026-12-30 22:31:21,024 [INFO] --- Step Info: Mode=DOWN, CPU Lv=2, Mem=100MB ---
+2026-12-30 22:31:21,025 [INFO] [Memory] Releasing... (-25MB) Total: 75MB
+2026-12-30 22:31:21,025 [INFO] [CPU] Occupy core for 2s (Level 2)
+2026-12-30 22:31:24,031 [INFO] --- Step Info: Mode=DOWN, CPU Lv=1, Mem=75MB ---
+2026-12-30 22:31:24,032 [INFO] [Memory] Releasing... (-25MB) Total: 50MB
+2026-12-30 22:31:24,032 [INFO] [CPU] Occupy core for 1s (Level 1)
+2026-12-30 22:31:26,036 [INFO] --- Step Info: Mode=DOWN, CPU Lv=0, Mem=50MB ---
+2026-12-30 22:31:26,037 [INFO] [Memory] Releasing... (-25MB) Total: 25MB
+2026-12-30 22:31:27,042 [INFO] --- Step Info: Mode=DOWN, CPU Lv=0, Mem=25MB ---
+2026-12-30 22:31:27,044 [INFO] [Memory] Releasing... (-25MB) Total: 0MB
+2026-12-30 22:31:28,047 [INFO] >>> BOTTOM REACHED (Idle). Switching to RAMP UP. ▲ <<<
+2026-12-30 22:31:28,048 [INFO] --- Step Info: Mode=UP, CPU Lv=1, Mem=0MB ---
+2026-12-30 22:31:28,060 [INFO] [Memory] Increasing... (+25 MB) Total: 25 MB
+2026-12-30 22:31:28,060 [INFO] [CPU] Occupy core for 1s (Level 1)
+2026-12-30 22:31:30,067 [INFO] --- Step Info: Mode=UP, CPU Lv=2, Mem=25MB ---
+2026-12-30 22:31:30,082 [INFO] [Memory] Increasing... (+25 MB) Total: 50 MB
+2026-12-30 22:31:30,082 [INFO] [CPU] Occupy core for 2s (Level 2)
+2026-12-30 22:31:33,088 [INFO] --- Step Info: Mode=UP, CPU Lv=3, Mem=50MB ---
+2026-12-30 22:31:33,106 [INFO] [Memory] Increasing... (+25 MB) Total: 75 MB
+2026-12-30 22:31:33,106 [INFO] [CPU] Occupy core for 3s (Level 3)
+2026-12-30 22:31:37,113 [INFO] --- Step Info: Mode=UP, CPU Lv=4, Mem=75MB ---
+2026-12-30 22:31:37,134 [INFO] [Memory] Increasing... (+25 MB) Total: 100 MB
+2026-12-30 22:31:37,134 [INFO] [CPU] Occupy core for 4s (Level 4)
+2026-12-30 22:31:42,140 [INFO] --- Step Info: Mode=UP, CPU Lv=5, Mem=100MB ---
+2026-12-30 22:31:42,155 [INFO] [Memory] Increasing... (+25 MB) Total: 125 MB
+2026-12-30 22:31:42,155 [INFO] [CPU] Occupy core for 5s (Level 5)
+2026-12-30 22:31:48,162 [INFO] --- Step Info: Mode=UP, CPU Lv=6, Mem=125MB ---
+2026-12-30 22:31:48,177 [INFO] [Memory] Increasing... (+25 MB) Total: 150 MB
+2026-12-30 22:31:48,177 [INFO] [CPU] Occupy core for 5s (Level 6)
+2026-12-30 22:31:54,182 [INFO] --- Step Info: Mode=UP, CPU Lv=7, Mem=150MB ---
+2026-12-30 22:31:54,197 [INFO] [Memory] Increasing... (+25 MB) Total: 175 MB
+2026-12-30 22:31:54,197 [INFO] [CPU] Occupy core for 5s (Level 7)
+2026-12-30 22:32:00,202 [INFO] --- Step Info: Mode=UP, CPU Lv=8, Mem=175MB ---
+2026-12-30 22:32:00,216 [INFO] [Memory] Increasing... (+25 MB) Total: 200 MB
+2026-12-30 22:32:00,216 [INFO] [CPU] Occupy core for 5s (Level 8)
+2026-12-30 22:32:06,222 [INFO] --- Step Info: Mode=UP, CPU Lv=9, Mem=200MB ---
+2026-12-30 22:32:06,237 [INFO] [Memory] Increasing... (+25 MB) Total: 225 MB
+2026-12-30 22:32:06,237 [INFO] [CPU] Occupy core for 5s (Level 9)
+2026-12-30 22:32:12,242 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=225MB ---
+2026-12-30 22:32:12,259 [INFO] [Memory] Increasing... (+25 MB) Total: 250 MB
+2026-12-30 22:32:12,259 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:32:18,264 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=250MB ---
+2026-12-30 22:32:18,281 [INFO] [Memory] Increasing... (+25 MB) Total: 275 MB
+2026-12-30 22:32:18,281 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:32:24,288 [INFO] >>> PEAK REACHED (Max Load). Switching to RAMP DOWN. ▼ <<<
+2026-12-30 22:32:24,288 [INFO] --- Step Info: Mode=DOWN, CPU Lv=9, Mem=275MB ---
+2026-12-30 22:32:24,288 [INFO] [Memory] Releasing... (-25MB) Total: 250MB
+2026-12-30 22:32:24,288 [INFO] [CPU] Occupy core for 5s (Level 9)
+2026-12-30 22:32:30,294 [INFO] --- Step Info: Mode=DOWN, CPU Lv=8, Mem=250MB ---
+2026-12-30 22:32:30,295 [INFO] [Memory] Releasing... (-25MB) Total: 225MB
+2026-12-30 22:32:30,295 [INFO] [CPU] Occupy core for 5s (Level 8)
+2026-12-30 22:32:36,301 [INFO] --- Step Info: Mode=DOWN, CPU Lv=7, Mem=225MB ---
+2026-12-30 22:32:36,301 [INFO] [Memory] Releasing... (-25MB) Total: 200MB
+2026-12-30 22:32:36,301 [INFO] [CPU] Occupy core for 5s (Level 7)
+2026-12-30 22:32:42,307 [INFO] --- Step Info: Mode=DOWN, CPU Lv=6, Mem=200MB ---
+2026-12-30 22:32:42,310 [INFO] [Memory] Releasing... (-25MB) Total: 175MB
+2026-12-30 22:32:42,310 [INFO] [CPU] Occupy core for 5s (Level 6)
+2026-12-30 22:32:48,316 [INFO] --- Step Info: Mode=DOWN, CPU Lv=5, Mem=175MB ---
+2026-12-30 22:32:48,316 [INFO] [Memory] Releasing... (-25MB) Total: 150MB
+2026-12-30 22:32:48,316 [INFO] [CPU] Occupy core for 5s (Level 5)
+2026-12-30 22:32:54,323 [INFO] --- Step Info: Mode=DOWN, CPU Lv=4, Mem=150MB ---
+2026-12-30 22:32:54,324 [INFO] [Memory] Releasing... (-25MB) Total: 125MB
+2026-12-30 22:32:54,324 [INFO] [CPU] Occupy core for 4s (Level 4)
+2026-12-30 22:32:59,331 [INFO] --- Step Info: Mode=DOWN, CPU Lv=3, Mem=125MB ---
+2026-12-30 22:32:59,331 [INFO] [Memory] Releasing... (-25MB) Total: 100MB
+2026-12-30 22:32:59,331 [INFO] [CPU] Occupy core for 3s (Level 3)
+2026-12-30 22:33:03,337 [INFO] --- Step Info: Mode=DOWN, CPU Lv=2, Mem=100MB ---
+2026-12-30 22:33:03,338 [INFO] [Memory] Releasing... (-25MB) Total: 75MB
+2026-12-30 22:33:03,338 [INFO] [CPU] Occupy core for 2s (Level 2)
+2026-12-30 22:33:06,344 [INFO] --- Step Info: Mode=DOWN, CPU Lv=1, Mem=75MB ---
+2026-12-30 22:33:06,344 [INFO] [Memory] Releasing... (-25MB) Total: 50MB
+2026-12-30 22:33:06,344 [INFO] [CPU] Occupy core for 1s (Level 1)
+2026-12-30 22:33:08,350 [INFO] --- Step Info: Mode=DOWN, CPU Lv=0, Mem=50MB ---
+2026-12-30 22:33:08,352 [INFO] [Memory] Releasing... (-25MB) Total: 25MB
+2026-12-30 22:33:09,357 [INFO] --- Step Info: Mode=DOWN, CPU Lv=0, Mem=25MB ---
+2026-12-30 22:33:09,357 [INFO] [Memory] Releasing... (-25MB) Total: 0MB
+2026-12-30 22:33:10,363 [INFO] >>> BOTTOM REACHED (Idle). Switching to RAMP UP. ▲ <<<
+2026-12-30 22:33:10,363 [INFO] --- Step Info: Mode=UP, CPU Lv=1, Mem=0MB ---
+2026-12-30 22:33:10,376 [INFO] [Memory] Increasing... (+25 MB) Total: 25 MB
+2026-12-30 22:33:10,376 [INFO] [CPU] Occupy core for 1s (Level 1)
+2026-12-30 22:33:12,380 [INFO] --- Step Info: Mode=UP, CPU Lv=2, Mem=25MB ---
+2026-12-30 22:33:12,395 [INFO] [Memory] Increasing... (+25 MB) Total: 50 MB
+2026-12-30 22:33:12,395 [INFO] [CPU] Occupy core for 2s (Level 2)
+2026-12-30 22:33:15,399 [INFO] --- Step Info: Mode=UP, CPU Lv=3, Mem=50MB ---
+2026-12-30 22:33:15,419 [INFO] [Memory] Increasing... (+25 MB) Total: 75 MB
+2026-12-30 22:33:15,419 [INFO] [CPU] Occupy core for 3s (Level 3)
+2026-12-30 22:33:19,425 [INFO] --- Step Info: Mode=UP, CPU Lv=4, Mem=75MB ---
+2026-12-30 22:33:19,443 [INFO] [Memory] Increasing... (+25 MB) Total: 100 MB
+2026-12-30 22:33:19,443 [INFO] [CPU] Occupy core for 4s (Level 4)
+2026-12-30 22:33:24,448 [INFO] --- Step Info: Mode=UP, CPU Lv=5, Mem=100MB ---
+2026-12-30 22:33:24,465 [INFO] [Memory] Increasing... (+25 MB) Total: 125 MB
+2026-12-30 22:33:24,465 [INFO] [CPU] Occupy core for 5s (Level 5)
+2026-12-30 22:33:30,470 [INFO] --- Step Info: Mode=UP, CPU Lv=6, Mem=125MB ---
+2026-12-30 22:33:30,484 [INFO] [Memory] Increasing... (+25 MB) Total: 150 MB
+2026-12-30 22:33:30,484 [INFO] [CPU] Occupy core for 5s (Level 6)
+2026-12-30 22:33:36,487 [INFO] --- Step Info: Mode=UP, CPU Lv=7, Mem=150MB ---
+2026-12-30 22:33:36,501 [INFO] [Memory] Increasing... (+25 MB) Total: 175 MB
+2026-12-30 22:33:36,501 [INFO] [CPU] Occupy core for 5s (Level 7)
+2026-12-30 22:33:42,507 [INFO] --- Step Info: Mode=UP, CPU Lv=8, Mem=175MB ---
+2026-12-30 22:33:42,521 [INFO] [Memory] Increasing... (+25 MB) Total: 200 MB
+2026-12-30 22:33:42,521 [INFO] [CPU] Occupy core for 5s (Level 8)
+2026-12-30 22:33:48,527 [INFO] --- Step Info: Mode=UP, CPU Lv=9, Mem=200MB ---
+2026-12-30 22:33:48,542 [INFO] [Memory] Increasing... (+25 MB) Total: 225 MB
+2026-12-30 22:33:48,543 [INFO] [CPU] Occupy core for 5s (Level 9)
+2026-12-30 22:33:54,548 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=225MB ---
+2026-12-30 22:33:54,565 [INFO] [Memory] Increasing... (+25 MB) Total: 250 MB
+2026-12-30 22:33:54,565 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:34:00,571 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=250MB ---
+2026-12-30 22:34:00,592 [INFO] [Memory] Increasing... (+25 MB) Total: 275 MB
+2026-12-30 22:34:00,592 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:34:06,599 [INFO] >>> PEAK REACHED (Max Load). Switching to RAMP DOWN. ▼ <<<
+2026-12-30 22:34:06,599 [INFO] --- Step Info: Mode=DOWN, CPU Lv=9, Mem=275MB ---
+2026-12-30 22:34:06,599 [INFO] [Memory] Releasing... (-25MB) Total: 250MB
+2026-12-30 22:34:06,599 [INFO] [CPU] Occupy core for 5s (Level 9)
+2026-12-30 22:34:12,604 [INFO] --- Step Info: Mode=DOWN, CPU Lv=8, Mem=250MB ---
+2026-12-30 22:34:12,606 [INFO] [Memory] Releasing... (-25MB) Total: 225MB
+2026-12-30 22:34:12,606 [INFO] [CPU] Occupy core for 5s (Level 8)
+2026-12-30 22:34:18,612 [INFO] --- Step Info: Mode=DOWN, CPU Lv=7, Mem=225MB ---
+2026-12-30 22:34:18,612 [INFO] [Memory] Releasing... (-25MB) Total: 200MB
+2026-12-30 22:34:18,612 [INFO] [CPU] Occupy core for 5s (Level 7)
+2026-12-30 22:34:24,618 [INFO] --- Step Info: Mode=DOWN, CPU Lv=6, Mem=200MB ---
+2026-12-30 22:34:24,620 [INFO] [Memory] Releasing... (-25MB) Total: 175MB
+2026-12-30 22:34:24,620 [INFO] [CPU] Occupy core for 5s (Level 6)
+2026-12-30 22:34:30,626 [INFO] --- Step Info: Mode=DOWN, CPU Lv=5, Mem=175MB ---
+2026-12-30 22:34:30,626 [INFO] [Memory] Releasing... (-25MB) Total: 150MB
+2026-12-30 22:34:30,626 [INFO] [CPU] Occupy core for 5s (Level 5)
+2026-12-30 22:34:36,632 [INFO] --- Step Info: Mode=DOWN, CPU Lv=4, Mem=150MB ---
+2026-12-30 22:34:36,634 [INFO] [Memory] Releasing... (-25MB) Total: 125MB
+2026-12-30 22:34:36,635 [INFO] [CPU] Occupy core for 4s (Level 4)
+2026-12-30 22:34:41,640 [INFO] --- Step Info: Mode=DOWN, CPU Lv=3, Mem=125MB ---
+2026-12-30 22:34:41,640 [INFO] [Memory] Releasing... (-25MB) Total: 100MB
+2026-12-30 22:34:41,640 [INFO] [CPU] Occupy core for 3s (Level 3)
+2026-12-30 22:34:45,646 [INFO] --- Step Info: Mode=DOWN, CPU Lv=2, Mem=100MB ---
+2026-12-30 22:34:45,648 [INFO] [Memory] Releasing... (-25MB) Total: 75MB
+2026-12-30 22:34:45,648 [INFO] [CPU] Occupy core for 2s (Level 2)
+2026-12-30 22:34:48,651 [INFO] --- Step Info: Mode=DOWN, CPU Lv=1, Mem=75MB ---
+2026-12-30 22:34:48,651 [INFO] [Memory] Releasing... (-25MB) Total: 50MB
+2026-12-30 22:34:48,651 [INFO] [CPU] Occupy core for 1s (Level 1)
+2026-12-30 22:34:50,658 [INFO] --- Step Info: Mode=DOWN, CPU Lv=0, Mem=50MB ---
+2026-12-30 22:34:50,660 [INFO] [Memory] Releasing... (-25MB) Total: 25MB
+2026-12-30 22:34:51,663 [INFO] --- Step Info: Mode=DOWN, CPU Lv=0, Mem=25MB ---
+2026-12-30 22:34:51,663 [INFO] [Memory] Releasing... (-25MB) Total: 0MB
+2026-12-30 22:34:52,669 [INFO] >>> BOTTOM REACHED (Idle). Switching to RAMP UP. ▲ <<<
+2026-12-30 22:34:52,669 [INFO] --- Step Info: Mode=UP, CPU Lv=1, Mem=0MB ---
+2026-12-30 22:34:52,673 [INFO] [Memory] Increasing... (+25 MB) Total: 25 MB
+2026-12-30 22:34:52,673 [INFO] [CPU] Occupy core for 1s (Level 1)
+2026-12-30 22:34:54,679 [INFO] --- Step Info: Mode=UP, CPU Lv=2, Mem=25MB ---
+2026-12-30 22:34:54,691 [INFO] [Memory] Increasing... (+25 MB) Total: 50 MB
+2026-12-30 22:34:54,691 [INFO] [CPU] Occupy core for 2s (Level 2)
+2026-12-30 22:34:57,698 [INFO] --- Step Info: Mode=UP, CPU Lv=3, Mem=50MB ---
+2026-12-30 22:34:57,709 [INFO] [Memory] Increasing... (+25 MB) Total: 75 MB
+2026-12-30 22:34:57,710 [INFO] [CPU] Occupy core for 3s (Level 3)
+2026-12-30 22:35:01,715 [INFO] --- Step Info: Mode=UP, CPU Lv=4, Mem=75MB ---
+2026-12-30 22:35:01,732 [INFO] [Memory] Increasing... (+25 MB) Total: 100 MB
+2026-12-30 22:35:01,732 [INFO] [CPU] Occupy core for 4s (Level 4)
+2026-12-30 22:35:06,738 [INFO] --- Step Info: Mode=UP, CPU Lv=5, Mem=100MB ---
+2026-12-30 22:35:06,755 [INFO] [Memory] Increasing... (+25 MB) Total: 125 MB
+2026-12-30 22:35:06,755 [INFO] [CPU] Occupy core for 5s (Level 5)
+2026-12-30 22:35:12,759 [INFO] --- Step Info: Mode=UP, CPU Lv=6, Mem=125MB ---
+2026-12-30 22:35:12,772 [INFO] [Memory] Increasing... (+25 MB) Total: 150 MB
+2026-12-30 22:35:12,772 [INFO] [CPU] Occupy core for 5s (Level 6)
+2026-12-30 22:35:18,778 [INFO] --- Step Info: Mode=UP, CPU Lv=7, Mem=150MB ---
+2026-12-30 22:35:18,793 [INFO] [Memory] Increasing... (+25 MB) Total: 175 MB
+2026-12-30 22:35:18,793 [INFO] [CPU] Occupy core for 5s (Level 7)
+2026-12-30 22:35:24,799 [INFO] --- Step Info: Mode=UP, CPU Lv=8, Mem=175MB ---
+2026-12-30 22:35:24,817 [INFO] [Memory] Increasing... (+25 MB) Total: 200 MB
+2026-12-30 22:35:24,817 [INFO] [CPU] Occupy core for 5s (Level 8)
+2026-12-30 22:35:30,823 [INFO] --- Step Info: Mode=UP, CPU Lv=9, Mem=200MB ---
+2026-12-30 22:35:30,840 [INFO] [Memory] Increasing... (+25 MB) Total: 225 MB
+2026-12-30 22:35:30,840 [INFO] [CPU] Occupy core for 5s (Level 9)
+2026-12-30 22:35:36,846 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=225MB ---
+2026-12-30 22:35:36,864 [INFO] [Memory] Increasing... (+25 MB) Total: 250 MB
+2026-12-30 22:35:36,864 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:35:42,867 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=250MB ---
+2026-12-30 22:35:42,889 [INFO] [Memory] Increasing... (+25 MB) Total: 275 MB
+2026-12-30 22:35:42,889 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:35:48,895 [INFO] >>> PEAK REACHED (Max Load). Switching to RAMP DOWN. ▼ <<<
+2026-12-30 22:35:48,895 [INFO] --- Step Info: Mode=DOWN, CPU Lv=9, Mem=275MB ---
+2026-12-30 22:35:48,895 [INFO] [Memory] Releasing... (-25MB) Total: 250MB
+2026-12-30 22:35:48,895 [INFO] [CPU] Occupy core for 5s (Level 9)
+2026-12-30 22:35:54,899 [INFO] --- Step Info: Mode=DOWN, CPU Lv=8, Mem=250MB ---
+2026-12-30 22:35:54,901 [INFO] [Memory] Releasing... (-25MB) Total: 225MB
+2026-12-30 22:35:54,901 [INFO] [CPU] Occupy core for 5s (Level 8)
+2026-12-30 22:36:00,907 [INFO] --- Step Info: Mode=DOWN, CPU Lv=7, Mem=225MB ---
+2026-12-30 22:36:00,907 [INFO] [Memory] Releasing... (-25MB) Total: 200MB
+2026-12-30 22:36:00,907 [INFO] [CPU] Occupy core for 5s (Level 7)
+2026-12-30 22:36:06,913 [INFO] --- Step Info: Mode=DOWN, CPU Lv=6, Mem=200MB ---
+2026-12-30 22:36:06,914 [INFO] [Memory] Releasing... (-25MB) Total: 175MB
+2026-12-30 22:36:06,914 [INFO] [CPU] Occupy core for 5s (Level 6)
+2026-12-30 22:36:12,919 [INFO] --- Step Info: Mode=DOWN, CPU Lv=5, Mem=175MB ---
+2026-12-30 22:36:12,919 [INFO] [Memory] Releasing... (-25MB) Total: 150MB
+2026-12-30 22:36:12,919 [INFO] [CPU] Occupy core for 5s (Level 5)
+2026-12-30 22:36:18,925 [INFO] --- Step Info: Mode=DOWN, CPU Lv=4, Mem=150MB ---
+2026-12-30 22:36:18,927 [INFO] [Memory] Releasing... (-25MB) Total: 125MB
+2026-12-30 22:36:18,927 [INFO] [CPU] Occupy core for 4s (Level 4)
+2026-12-30 22:36:23,933 [INFO] --- Step Info: Mode=DOWN, CPU Lv=3, Mem=125MB ---
+2026-12-30 22:36:23,934 [INFO] [Memory] Releasing... (-25MB) Total: 100MB
+2026-12-30 22:36:23,934 [INFO] [CPU] Occupy core for 3s (Level 3)
+2026-12-30 22:36:27,940 [INFO] --- Step Info: Mode=DOWN, CPU Lv=2, Mem=100MB ---
+2026-12-30 22:36:27,941 [INFO] [Memory] Releasing... (-25MB) Total: 75MB
+2026-12-30 22:36:27,941 [INFO] [CPU] Occupy core for 2s (Level 2)
+2026-12-30 22:36:30,947 [INFO] --- Step Info: Mode=DOWN, CPU Lv=1, Mem=75MB ---
+2026-12-30 22:36:30,947 [INFO] [Memory] Releasing... (-25MB) Total: 50MB
+2026-12-30 22:36:30,947 [INFO] [CPU] Occupy core for 1s (Level 1)
+2026-12-30 22:36:32,953 [INFO] --- Step Info: Mode=DOWN, CPU Lv=0, Mem=50MB ---
+2026-12-30 22:36:32,956 [INFO] [Memory] Releasing... (-25MB) Total: 25MB
+2026-12-30 22:36:33,959 [INFO] --- Step Info: Mode=DOWN, CPU Lv=0, Mem=25MB ---
+2026-12-30 22:36:33,959 [INFO] [Memory] Releasing... (-25MB) Total: 0MB
+2026-12-30 22:36:34,963 [INFO] >>> BOTTOM REACHED (Idle). Switching to RAMP UP. ▲ <<<
+2026-12-30 22:36:34,963 [INFO] --- Step Info: Mode=UP, CPU Lv=1, Mem=0MB ---
+2026-12-30 22:36:34,970 [INFO] [Memory] Increasing... (+25 MB) Total: 25 MB
+2026-12-30 22:36:34,970 [INFO] [CPU] Occupy core for 1s (Level 1)
+2026-12-30 22:36:36,976 [INFO] --- Step Info: Mode=UP, CPU Lv=2, Mem=25MB ---
+2026-12-30 22:36:36,989 [INFO] [Memory] Increasing... (+25 MB) Total: 50 MB
+2026-12-30 22:36:36,989 [INFO] [CPU] Occupy core for 2s (Level 2)
+2026-12-30 22:36:39,994 [INFO] --- Step Info: Mode=UP, CPU Lv=3, Mem=50MB ---
+2026-12-30 22:36:40,006 [INFO] [Memory] Increasing... (+25 MB) Total: 75 MB
+2026-12-30 22:36:40,006 [INFO] [CPU] Occupy core for 3s (Level 3)
+2026-12-30 22:36:44,011 [INFO] --- Step Info: Mode=UP, CPU Lv=4, Mem=75MB ---
+2026-12-30 22:36:44,026 [INFO] [Memory] Increasing... (+25 MB) Total: 100 MB
+2026-12-30 22:36:44,026 [INFO] [CPU] Occupy core for 4s (Level 4)
+2026-12-30 22:36:49,031 [INFO] --- Step Info: Mode=UP, CPU Lv=5, Mem=100MB ---
+2026-12-30 22:36:49,046 [INFO] [Memory] Increasing... (+25 MB) Total: 125 MB
+2026-12-30 22:36:49,046 [INFO] [CPU] Occupy core for 5s (Level 5)
+2026-12-30 22:36:55,051 [INFO] --- Step Info: Mode=UP, CPU Lv=6, Mem=125MB ---
+2026-12-30 22:36:55,065 [INFO] [Memory] Increasing... (+25 MB) Total: 150 MB
+2026-12-30 22:36:55,065 [INFO] [CPU] Occupy core for 5s (Level 6)
+2026-12-30 22:37:01,071 [INFO] --- Step Info: Mode=UP, CPU Lv=7, Mem=150MB ---
+2026-12-30 22:37:01,085 [INFO] [Memory] Increasing... (+25 MB) Total: 175 MB
+2026-12-30 22:37:01,085 [INFO] [CPU] Occupy core for 5s (Level 7)
+2026-12-30 22:37:07,091 [INFO] --- Step Info: Mode=UP, CPU Lv=8, Mem=175MB ---
+2026-12-30 22:37:07,106 [INFO] [Memory] Increasing... (+25 MB) Total: 200 MB
+2026-12-30 22:37:07,106 [INFO] [CPU] Occupy core for 5s (Level 8)
+2026-12-30 22:37:13,112 [INFO] --- Step Info: Mode=UP, CPU Lv=9, Mem=200MB ---
+2026-12-30 22:37:13,132 [INFO] [Memory] Increasing... (+25 MB) Total: 225 MB
+2026-12-30 22:37:13,132 [INFO] [CPU] Occupy core for 5s (Level 9)
+2026-12-30 22:37:19,138 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=225MB ---
+2026-12-30 22:37:19,154 [INFO] [Memory] Increasing... (+25 MB) Total: 250 MB
+2026-12-30 22:37:19,154 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:37:25,160 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=250MB ---
+2026-12-30 22:37:25,174 [INFO] [Memory] Increasing... (+25 MB) Total: 275 MB
+2026-12-30 22:37:25,174 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:37:31,179 [INFO] >>> PEAK REACHED (Max Load). Switching to RAMP DOWN. ▼ <<<
+2026-12-30 22:37:31,179 [INFO] --- Step Info: Mode=DOWN, CPU Lv=9, Mem=275MB ---
+2026-12-30 22:37:31,179 [INFO] [Memory] Releasing... (-25MB) Total: 250MB
+2026-12-30 22:37:31,179 [INFO] [CPU] Occupy core for 5s (Level 9)
+2026-12-30 22:37:37,185 [INFO] --- Step Info: Mode=DOWN, CPU Lv=8, Mem=250MB ---
+2026-12-30 22:37:37,186 [INFO] [Memory] Releasing... (-25MB) Total: 225MB
+2026-12-30 22:37:37,186 [INFO] [CPU] Occupy core for 5s (Level 8)
+2026-12-30 22:37:43,192 [INFO] --- Step Info: Mode=DOWN, CPU Lv=7, Mem=225MB ---
+2026-12-30 22:37:43,192 [INFO] [Memory] Releasing... (-25MB) Total: 200MB
+2026-12-30 22:37:43,192 [INFO] [CPU] Occupy core for 5s (Level 7)
+2026-12-30 22:37:49,198 [INFO] --- Step Info: Mode=DOWN, CPU Lv=6, Mem=200MB ---
+2026-12-30 22:37:49,200 [INFO] [Memory] Releasing... (-25MB) Total: 175MB
+2026-12-30 22:37:49,200 [INFO] [CPU] Occupy core for 5s (Level 6)
+2026-12-30 22:37:55,206 [INFO] --- Step Info: Mode=DOWN, CPU Lv=5, Mem=175MB ---
+2026-12-30 22:37:55,206 [INFO] [Memory] Releasing... (-25MB) Total: 150MB
+2026-12-30 22:37:55,206 [INFO] [CPU] Occupy core for 5s (Level 5)
+2026-12-30 22:38:01,211 [INFO] --- Step Info: Mode=DOWN, CPU Lv=4, Mem=150MB ---
+2026-12-30 22:38:01,212 [INFO] [Memory] Releasing... (-25MB) Total: 125MB
+2026-12-30 22:38:01,212 [INFO] [CPU] Occupy core for 4s (Level 4)
+2026-12-30 22:38:06,215 [INFO] --- Step Info: Mode=DOWN, CPU Lv=3, Mem=125MB ---
+2026-12-30 22:38:06,216 [INFO] [Memory] Releasing... (-25MB) Total: 100MB
+2026-12-30 22:38:06,216 [INFO] [CPU] Occupy core for 3s (Level 3)
+2026-12-30 22:38:10,221 [INFO] --- Step Info: Mode=DOWN, CPU Lv=2, Mem=100MB ---
+2026-12-30 22:38:10,223 [INFO] [Memory] Releasing... (-25MB) Total: 75MB
+2026-12-30 22:38:10,223 [INFO] [CPU] Occupy core for 2s (Level 2)
+2026-12-30 22:38:13,227 [INFO] --- Step Info: Mode=DOWN, CPU Lv=1, Mem=75MB ---
+2026-12-30 22:38:13,227 [INFO] [Memory] Releasing... (-25MB) Total: 50MB
+2026-12-30 22:38:13,227 [INFO] [CPU] Occupy core for 1s (Level 1)
+2026-12-30 22:38:15,234 [INFO] --- Step Info: Mode=DOWN, CPU Lv=0, Mem=50MB ---
+2026-12-30 22:38:15,237 [INFO] [Memory] Releasing... (-25MB) Total: 25MB
+2026-12-30 22:38:16,242 [INFO] --- Step Info: Mode=DOWN, CPU Lv=0, Mem=25MB ---
+2026-12-30 22:38:16,242 [INFO] [Memory] Releasing... (-25MB) Total: 0MB
+2026-12-30 22:38:17,247 [INFO] >>> BOTTOM REACHED (Idle). Switching to RAMP UP. ▲ <<<
+2026-12-30 22:38:17,247 [INFO] --- Step Info: Mode=UP, CPU Lv=1, Mem=0MB ---
+2026-12-30 22:38:17,249 [INFO] [Memory] Increasing... (+25 MB) Total: 25 MB
+2026-12-30 22:38:17,249 [INFO] [CPU] Occupy core for 1s (Level 1)
+2026-12-30 22:38:19,256 [INFO] --- Step Info: Mode=UP, CPU Lv=2, Mem=25MB ---
+2026-12-30 22:38:19,266 [INFO] [Memory] Increasing... (+25 MB) Total: 50 MB
+2026-12-30 22:38:19,266 [INFO] [CPU] Occupy core for 2s (Level 2)
+2026-12-30 22:38:22,272 [INFO] --- Step Info: Mode=UP, CPU Lv=3, Mem=50MB ---
+2026-12-30 22:38:22,282 [INFO] [Memory] Increasing... (+25 MB) Total: 75 MB
+2026-12-30 22:38:22,282 [INFO] [CPU] Occupy core for 3s (Level 3)
+2026-12-30 22:38:26,288 [INFO] --- Step Info: Mode=UP, CPU Lv=4, Mem=75MB ---
+2026-12-30 22:38:26,299 [INFO] [Memory] Increasing... (+25 MB) Total: 100 MB
+2026-12-30 22:38:26,299 [INFO] [CPU] Occupy core for 4s (Level 4)
+2026-12-30 22:38:31,303 [INFO] --- Step Info: Mode=UP, CPU Lv=5, Mem=100MB ---
+2026-12-30 22:38:31,320 [INFO] [Memory] Increasing... (+25 MB) Total: 125 MB
+2026-12-30 22:38:31,320 [INFO] [CPU] Occupy core for 5s (Level 5)
+2026-12-30 22:38:37,326 [INFO] --- Step Info: Mode=UP, CPU Lv=6, Mem=125MB ---
+2026-12-30 22:38:37,342 [INFO] [Memory] Increasing... (+25 MB) Total: 150 MB
+2026-12-30 22:38:37,343 [INFO] [CPU] Occupy core for 5s (Level 6)
+2026-12-30 22:38:43,348 [INFO] --- Step Info: Mode=UP, CPU Lv=7, Mem=150MB ---
+2026-12-30 22:38:43,363 [INFO] [Memory] Increasing... (+25 MB) Total: 175 MB
+2026-12-30 22:38:43,363 [INFO] [CPU] Occupy core for 5s (Level 7)
+2026-12-30 22:38:49,367 [INFO] --- Step Info: Mode=UP, CPU Lv=8, Mem=175MB ---
+2026-12-30 22:38:49,382 [INFO] [Memory] Increasing... (+25 MB) Total: 200 MB
+2026-12-30 22:38:49,382 [INFO] [CPU] Occupy core for 5s (Level 8)
+2026-12-30 22:38:55,388 [INFO] --- Step Info: Mode=UP, CPU Lv=9, Mem=200MB ---
+2026-12-30 22:38:55,403 [INFO] [Memory] Increasing... (+25 MB) Total: 225 MB
+2026-12-30 22:38:55,403 [INFO] [CPU] Occupy core for 5s (Level 9)
+2026-12-30 22:39:01,407 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=225MB ---
+2026-12-30 22:39:01,422 [INFO] [Memory] Increasing... (+25 MB) Total: 250 MB
+2026-12-30 22:39:01,423 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:39:07,428 [INFO] --- Step Info: Mode=UP, CPU Lv=10, Mem=250MB ---
+2026-12-30 22:39:07,450 [INFO] [Memory] Increasing... (+25 MB) Total: 275 MB
+2026-12-30 22:39:07,450 [INFO] [CPU] Occupy core for 5s (Level 10)
+2026-12-30 22:39:13,456 [INFO] >>> PEAK REACHED (Max Load). Switching to RAMP DOWN. ▼ <<<
+2026-12-30 22:39:13,456 [INFO] --- Step Info: Mode=DOWN, CPU Lv=9, Mem=275MB ---
+2026-12-30 22:39:13,456 [INFO] [Memory] Releasing... (-25MB) Total: 250MB
+2026-12-30 22:39:13,456 [INFO] [CPU] Occupy core for 5s (Level 9)
+2026-12-30 22:39:19,462 [INFO] --- Step Info: Mode=DOWN, CPU Lv=8, Mem=250MB ---
+2026-12-30 22:39:19,463 [INFO] [Memory] Releasing... (-25MB) Total: 225MB
+2026-12-30 22:39:19,463 [INFO] [CPU] Occupy core for 5s (Level 8)
+2026-12-30 22:39:25,463 [INFO] --- Step Info: Mode=DOWN, CPU Lv=7, Mem=225MB ---
+2026-12-30 22:39:25,464 [INFO] [Memory] Releasing... (-25MB) Total: 200MB
+2026-12-30 22:39:25,464 [INFO] [CPU] Occupy core for 5s (Level 7)
+2026-12-30 22:39:31,470 [INFO] --- Step Info: Mode=DOWN, CPU Lv=6, Mem=200MB ---
+2026-12-30 22:39:31,471 [INFO] [Memory] Releasing... (-25MB) Total: 175MB
+2026-12-30 22:39:31,472 [INFO] [CPU] Occupy core for 5s (Level 6)
+2026-12-30 22:39:37,478 [INFO] --- Step Info: Mode=DOWN, CPU Lv=5, Mem=175MB ---
+2026-12-30 22:39:37,478 [INFO] [Memory] Releasing... (-25MB) Total: 150MB
+2026-12-30 22:39:37,479 [INFO] [CPU] Occupy core for 5s (Level 5)
+2026-12-30 22:39:43,485 [INFO] --- Step Info: Mode=DOWN, CPU Lv=4, Mem=150MB ---
+2026-12-30 22:39:43,486 [INFO] [Memory] Releasing... (-25MB) Total: 125MB
+2026-12-30 22:39:43,487 [INFO] [CPU] Occupy core for 4s (Level 4)
+2026-12-30 22:39:44,970 [INFO] === Agent Shutdown. Releasing resources. ===
+2026-12-30 22:39:44,971 [INFO] User interrupted process. Shutting down gracefully...

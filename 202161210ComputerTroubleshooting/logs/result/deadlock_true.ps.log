@@ -1,0 +1,84 @@
+===== 2026-12-30 22:29:46
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one deadlock_true  ./deadlock.py
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one deadlock_true  ./deadlock.py
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh deadlock_true ./deadlock.py
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh deadlock_true ./deadlock.py
+grayliar      11       7  0 22:29 pts/0    00:00:00 /usr/bin/python3 ./deadlock.py
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 Sl   00:00:00 futex_do_wait        deadlock.py
+     11      13 Sl   00:00:00 hrtimer_nanosleep    Thread-1 (work)
+     11      14 Sl   00:00:00 hrtimer_nanosleep    Thread-2 (work)
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     11 grayliar  20   0  164776  11232   7080 S   0.0   0.1   0:00.01 deadloc+
+     13 grayliar  20   0  164776  11232   7080 S   0.0   0.1   0:00.00 Thread-+
+     14 grayliar  20   0  164776  11232   7080 S   0.0   0.1   0:00.00 Thread-+
+===== 2026-12-30 22:29:51
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one deadlock_true  ./deadlock.py
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one deadlock_true  ./deadlock.py
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh deadlock_true ./deadlock.py
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh deadlock_true ./deadlock.py
+grayliar      11       7  0 22:29 pts/0    00:00:00 /usr/bin/python3 ./deadlock.py
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 Sl   00:00:00 futex_do_wait        deadlock.py
+     11      13 Sl   00:00:00 futex_do_wait        Thread-1 (work)
+     11      14 Sl   00:00:00 futex_do_wait        Thread-2 (work)
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     11 grayliar  20   0  164776  11232   7080 S   0.0   0.1   0:00.01 deadloc+
+     13 grayliar  20   0  164776  11232   7080 S   0.0   0.1   0:00.00 Thread-+
+     14 grayliar  20   0  164776  11232   7080 S   0.0   0.1   0:00.00 Thread-+
+===== 2026-12-30 22:29:56
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one deadlock_true  ./deadlock.py
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one deadlock_true  ./deadlock.py
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh deadlock_true ./deadlock.py
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh deadlock_true ./deadlock.py
+grayliar      11       7  0 22:29 pts/0    00:00:00 /usr/bin/python3 ./deadlock.py
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 Sl   00:00:00 futex_do_wait        deadlock.py
+     11      13 Sl   00:00:00 futex_do_wait        Thread-1 (work)
+     11      14 Sl   00:00:00 futex_do_wait        Thread-2 (work)
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     11 grayliar  20   0  164776  11232   7080 S   0.0   0.1   0:00.01 deadloc+
+     13 grayliar  20   0  164776  11232   7080 S   0.0   0.1   0:00.00 Thread-+
+     14 grayliar  20   0  164776  11232   7080 S   0.0   0.1   0:00.00 Thread-+
+===== 2026-12-30 22:30:01
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one deadlock_true  ./deadlock.py
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one deadlock_true  ./deadlock.py
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh deadlock_true ./deadlock.py
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh deadlock_true ./deadlock.py
+grayliar      11       7  0 22:29 pts/0    00:00:00 /usr/bin/python3 ./deadlock.py
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 Sl   00:00:00 futex_do_wait        deadlock.py
+     11      13 Sl   00:00:00 futex_do_wait        Thread-1 (work)
+     11      14 Sl   00:00:00 futex_do_wait        Thread-2 (work)
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     11 grayliar  20   0  164776  11232   7080 S   0.0   0.1   0:00.01 deadloc+
+     13 grayliar  20   0  164776  11232   7080 S   0.0   0.1   0:00.00 Thread-+
+     14 grayliar  20   0  164776  11232   7080 S   0.0   0.1   0:00.00 Thread-+
+===== 2026-12-30 22:30:06
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one deadlock_true  ./deadlock.py
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one deadlock_true  ./deadlock.py
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh deadlock_true ./deadlock.py
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh deadlock_true ./deadlock.py
+grayliar      11       7  0 22:29 pts/0    00:00:00 /usr/bin/python3 ./deadlock.py
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 Sl   00:00:00 futex_do_wait        deadlock.py
+     11      13 Sl   00:00:00 futex_do_wait        Thread-1 (work)
+     11      14 Sl   00:00:00 futex_do_wait        Thread-2 (work)
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     11 grayliar  20   0  164776  11232   7080 S   0.0   0.1   0:00.01 deadloc+
+     13 grayliar  20   0  164776  11232   7080 S   0.0   0.1   0:00.00 Thread-+
+     14 grayliar  20   0  164776  11232   7080 S   0.0   0.1   0:00.00 Thread-+
+===== 2026-12-30 22:30:12
+grayliar       1       0  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one deadlock_true  ./deadlock.py
+grayliar       4       1  0 22:29 pts/0    00:00:00 /bin/bash ./measure_all.sh one deadlock_true  ./deadlock.py
+grayliar       6       1  0 22:29 pts/0    00:00:00 timeout -s INT 600 ./result.sh deadlock_true ./deadlock.py
+grayliar       7       6  0 22:29 pts/0    00:00:00 /bin/bash ./result.sh deadlock_true ./deadlock.py
+grayliar      11       7  0 22:29 pts/0    00:00:00 /usr/bin/python3 ./deadlock.py
+    PID     TID STAT     TIME WCHAN                COMMAND
+     11      11 Sl   00:00:00 futex_do_wait        deadlock.py
+     11      13 Sl   00:00:00 futex_do_wait        Thread-1 (work)
+     11      14 Sl   00:00:00 futex_do_wait        Thread-2 (work)
+    PID USER      PR  NI    VIRT    RES    SHR S  %CPU  %MEM     TIME+ COMMAND
+     11 grayliar  20   0  164776  11232   7080 S   0.0   0.1   0:00.01 deadloc+
+     13 grayliar  20   0  164776  11232   7080 S   0.0   0.1   0:00.00 Thread-+
+     14 grayliar  20   0  164776  11232   7080 S   0.0   0.1   0:00.00 Thread-+
